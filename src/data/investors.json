@@ -1,0 +1,258 @@
+[
+  {
+    "id": "inv-1",
+    "name": "Diya Sharma",
+    "type": "Corporate",
+    "preferredIndustries": [
+      "E-Commerce",
+      "FinTech"
+    ],
+    "riskAppetite": "High",
+    "budgetMin": 700000,
+    "budgetMax": 4600000,
+    "totalInvested": 345800000,
+    "activeDeals": 13,
+    "city": "Hyderabad",
+    "joinedYear": 2024
+  },
+  {
+    "id": "inv-2",
+    "name": "Karan Kapoor",
+    "type": "Family Office",
+    "preferredIndustries": [
+      "CleanEnergy",
+      "FinTech"
+    ],
+    "riskAppetite": "High",
+    "budgetMin": 900000,
+    "budgetMax": 73300000,
+    "totalInvested": 54400000,
+    "activeDeals": 10,
+    "city": "Pune",
+    "joinedYear": 2017
+  },
+  {
+    "id": "inv-3",
+    "name": "Arjun Patel",
+    "type": "Family Office",
+    "preferredIndustries": [
+      "Real Estate",
+      "CleanEnergy"
+    ],
+    "riskAppetite": "Low",
+    "budgetMin": 2000000,
+    "budgetMax": 74400000,
+    "totalInvested": 373600000,
+    "activeDeals": 10,
+    "city": "Delhi NCR",
+    "joinedYear": 2017
+  },
+  {
+    "id": "inv-4",
+    "name": "Aisha Bose",
+    "type": "Corporate",
+    "preferredIndustries": [
+      "FinTech",
+      "E-Commerce"
+    ],
+    "riskAppetite": "High",
+    "budgetMin": 1400000,
+    "budgetMax": 84000000,
+    "totalInvested": 367500000,
+    "activeDeals": 14,
+    "city": "Ahmedabad",
+    "joinedYear": 2017
+  },
+  {
+    "id": "inv-5",
+    "name": "Zara Nair",
+    "type": "Angel",
+    "preferredIndustries": [
+      "D2C Consumer",
+      "AgriTech"
+    ],
+    "riskAppetite": "Medium",
+    "budgetMin": 1800000,
+    "budgetMax": 34200000,
+    "totalInvested": 296100000,
+    "activeDeals": 10,
+    "city": "Chennai",
+    "joinedYear": 2017
+  },
+  {
+    "id": "inv-6",
+    "name": "Ananya Chopra",
+    "type": "VC Firm",
+    "preferredIndustries": [
+      "HealthTech",
+      "E-Commerce"
+    ],
+    "riskAppetite": "Medium",
+    "budgetMin": 300000,
+    "budgetMax": 80000000,
+    "totalInvested": 268400000,
+    "activeDeals": 10,
+    "city": "Chennai",
+    "joinedYear": 2018
+  },
+  {
+    "id": "inv-7",
+    "name": "Diya Malhotra",
+    "type": "Angel",
+    "preferredIndustries": [
+      "Logistics",
+      "SaaS"
+    ],
+    "riskAppetite": "Medium",
+    "budgetMin": 800000,
+    "budgetMax": 30100000,
+    "totalInvested": 69700000,
+    "activeDeals": 10,
+    "city": "Hyderabad",
+    "joinedYear": 2021
+  },
+  {
+    "id": "inv-8",
+    "name": "Aisha Gupta",
+    "type": "Angel",
+    "preferredIndustries": [
+      "D2C Consumer",
+      "AgriTech"
+    ],
+    "riskAppetite": "Low",
+    "budgetMin": 700000,
+    "budgetMax": 95100000,
+    "totalInvested": 475100000,
+    "activeDeals": 9,
+    "city": "Delhi NCR",
+    "joinedYear": 2018
+  },
+  {
+    "id": "inv-9",
+    "name": "Neha Iyer",
+    "type": "VC Firm",
+    "preferredIndustries": [
+      "Real Estate",
+      "CleanEnergy"
+    ],
+    "riskAppetite": "Low",
+    "budgetMin": 400000,
+    "budgetMax": 61600000,
+    "totalInvested": 353600000,
+    "activeDeals": 7,
+    "city": "Hyderabad",
+    "joinedYear": 2019
+  },
+  {
+    "id": "inv-10",
+    "name": "Aisha Sharma",
+    "type": "Family Office",
+    "preferredIndustries": [
+      "Logistics",
+      "FinTech"
+    ],
+    "riskAppetite": "Low",
+    "budgetMin": 700000,
+    "budgetMax": 44500000,
+    "totalInvested": 32900000,
+    "activeDeals": 8,
+    "city": "Chennai",
+    "joinedYear": 2020
+  },
+  {
+    "id": "inv-11",
+    "name": "Rahul Sharma",
+    "type": "VC Firm",
+    "preferredIndustries": [
+      "FinTech",
+      "Manufacturing"
+    ],
+    "riskAppetite": "Medium",
+    "budgetMin": 1900000,
+    "budgetMax": 94100000,
+    "totalInvested": 192900000,
+    "activeDeals": 12,
+    "city": "Jaipur",
+    "joinedYear": 2021
+  },
+  {
+    "id": "inv-12",
+    "name": "Rohan Chopra",
+    "type": "Family Office",
+    "preferredIndustries": [
+      "AgriTech",
+      "Real Estate"
+    ],
+    "riskAppetite": "Medium",
+    "budgetMin": 1500000,
+    "budgetMax": 8100000,
+    "totalInvested": 171600000,
+    "activeDeals": 11,
+    "city": "Mumbai",
+    "joinedYear": 2019
+  },
+  {
+    "id": "inv-13",
+    "name": "Rohan Malhotra",
+    "type": "Angel",
+    "preferredIndustries": [
+      "E-Commerce",
+      "FinTech"
+    ],
+    "riskAppetite": "High",
+    "budgetMin": 1800000,
+    "budgetMax": 88800000,
+    "totalInvested": 127100000,
+    "activeDeals": 13,
+    "city": "Hyderabad",
+    "joinedYear": 2024
+  },
+  {
+    "id": "inv-14",
+    "name": "Vikram Reddy",
+    "type": "VC Firm",
+    "preferredIndustries": [
+      "SaaS",
+      "EdTech"
+    ],
+    "riskAppetite": "Low",
+    "budgetMin": 1600000,
+    "budgetMax": 34000000,
+    "totalInvested": 262200000,
+    "activeDeals": 12,
+    "city": "Jaipur",
+    "joinedYear": 2019
+  },
+  {
+    "id": "inv-15",
+    "name": "Karan Iyer",
+    "type": "VC Firm",
+    "preferredIndustries": [
+      "Logistics",
+      "SaaS"
+    ],
+    "riskAppetite": "Low",
+    "budgetMin": 1300000,
+    "budgetMax": 38900000,
+    "totalInvested": 455400000,
+    "activeDeals": 10,
+    "city": "Mumbai",
+    "joinedYear": 2021
+  },
+  {
+    "id": "inv-16",
+    "name": "Simran Iyer",
+    "type": "Corporate",
+    "preferredIndustries": [
+      "E-Commerce",
+      "AgriTech"
+    ],
+    "riskAppetite": "Low",
+    "budgetMin": 1400000,
+    "budgetMax": 67700000,
+    "totalInvested": 42200000,
+    "activeDeals": 4,
+    "city": "Bengaluru",
+    "joinedYear": 2023
+  }
+]

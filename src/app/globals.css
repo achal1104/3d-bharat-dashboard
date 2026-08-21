@@ -1,0 +1,134 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply relative bg-surface-light text-slate-800 dark:bg-surface-dark dark:text-slate-100;
+  transition: background-color 0.2s ease, color 0.2s ease;
+  min-height: 100vh;
+}
+
+/* Ambient mesh gradient, sits behind everything, fixed so it never scrolls away */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  @apply bg-mesh-light dark:bg-mesh-dark;
+  pointer-events: none;
+}
+
+/* Fine grain texture for a premium, non-flat surface */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  opacity: 0.5;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
+}
+
+/* Visible focus ring for keyboard users on every interactive element —
+   previously only form inputs had an explicit focus style via Tailwind
+   focus: classes; buttons/links relied on browser defaults which Safari
+   in particular renders very faintly against these surfaces. */
+a:focus-visible,
+button:focus-visible,
+[role="button"]:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #6c5ce8;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+.dark a:focus-visible,
+.dark button:focus-visible,
+.dark [role="button"]:focus-visible,
+.dark input:focus-visible,
+.dark select:focus-visible,
+.dark textarea:focus-visible {
+  outline-color: #a59df8;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  @apply rounded-full bg-slate-300 dark:bg-slate-700;
+}
+
+/* ---------- Glass surfaces ---------- */
+.glass-panel {
+  @apply border border-white/60 bg-white/70 shadow-card backdrop-blur-xl dark:border-white/[0.06] dark:bg-ink-800/70 dark:shadow-card-dark;
+}
+
+/* ---------- 3D tilt card ---------- */
+.tilt-3d {
+  perspective: 1200px;
+}
+.tilt-3d-inner {
+  transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateZ(var(--tz, 0px));
+  transform-style: preserve-3d;
+  transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform;
+}
+.tilt-3d:hover .tilt-3d-inner,
+.tilt-3d:focus-within .tilt-3d-inner {
+  transition: transform 0.12s ease-out;
+}
+.tilt-glare {
+  background: radial-gradient(
+    420px circle at var(--gx, 50%) var(--gy, 50%),
+    rgba(255, 255, 255, 0.35),
+    transparent 62%
+  );
+}
+.dark .tilt-glare {
+  background: radial-gradient(
+    420px circle at var(--gx, 50%) var(--gy, 50%),
+    rgba(255, 255, 255, 0.12),
+    transparent 62%
+  );
+}
+
+/* Animated gradient text for hero-ish numbers/headings */
+.text-gradient-brand {
+  @apply bg-gradient-to-r from-brand-500 via-brand-400 to-gold-400 bg-clip-text text-transparent;
+  background-size: 200% auto;
+  animation: gradient-shift 6s ease infinite;
+}
+@keyframes gradient-shift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+  .tilt-3d-inner {
+    transform: none !important;
+  }
+}
+
+@keyframes tabFadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pageFadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}

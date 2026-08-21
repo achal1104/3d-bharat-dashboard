@@ -1,0 +1,6545 @@
+[
+  {
+    "id": "deal-1",
+    "companyName": "Kiraana Connect",
+    "industry": "Logistics",
+    "stage": "Growth",
+    "city": "Mumbai",
+    "riskLevel": "Medium",
+    "roi": 24.2,
+    "investmentAsk": 33800000,
+    "raisedPct": 26,
+    "minTicket": 600000,
+    "employeeCount": 21,
+    "foundedYear": 2020,
+    "description": "Profitable Logistics operator in Mumbai with strong recurring revenue, raising growth capital to deepen market share.",
+    "financials": {
+      "revenue": 62800000,
+      "ebitdaMargin": 13.9,
+      "burnRate": 400000,
+      "valuation": 88200000
+    },
+    "riskFactors": [
+      "Market competition",
+      "Execution risk"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 3339440
+      },
+      {
+        "month": 2,
+        "value": 4082425
+      },
+      {
+        "month": 3,
+        "value": 4825411
+      },
+      {
+        "month": 4,
+        "value": 4953236
+      },
+      {
+        "month": 5,
+        "value": 5168942
+      },
+      {
+        "month": 6,
+        "value": 6263447
+      },
+      {
+        "month": 7,
+        "value": 6567033
+      },
+      {
+        "month": 8,
+        "value": 6694858
+      },
+      {
+        "month": 9,
+        "value": 7086324
+      },
+      {
+        "month": 10,
+        "value": 7829309
+      },
+      {
+        "month": 11,
+        "value": 8484415
+      },
+      {
+        "month": 12,
+        "value": 8875880
+      }
+    ],
+    "createdAt": "2025-07-19T12:31:22.198Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-2",
+    "companyName": "ZestMoney",
+    "industry": "FinTech",
+    "stage": "Growth",
+    "city": "Delhi NCR",
+    "riskLevel": "Low",
+    "roi": 12.5,
+    "investmentAsk": 30200000,
+    "raisedPct": 32,
+    "minTicket": 900000,
+    "employeeCount": 73,
+    "foundedYear": 2022,
+    "description": "Profitable FinTech operator in Delhi NCR with strong recurring revenue, raising growth capital to deepen market share.",
+    "financials": {
+      "revenue": 38800000,
+      "ebitdaMargin": 17.5,
+      "burnRate": 5400000,
+      "valuation": 40600000
+    },
+    "riskFactors": [
+      "Market competition",
+      "Regulatory changes",
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 3575680
+      },
+      {
+        "month": 2,
+        "value": 4199447
+      },
+      {
+        "month": 3,
+        "value": 5113135
+      },
+      {
+        "month": 4,
+        "value": 5833542
+      },
+      {
+        "month": 5,
+        "value": 5974109
+      },
+      {
+        "month": 6,
+        "value": 6211316
+      },
+      {
+        "month": 7,
+        "value": 6835084
+      },
+      {
+        "month": 8,
+        "value": 7362211
+      },
+      {
+        "month": 9,
+        "value": 7696058
+      },
+      {
+        "month": 10,
+        "value": 8803025
+      },
+      {
+        "month": 11,
+        "value": 9330153
+      },
+      {
+        "month": 12,
+        "value": 9857280
+      }
+    ],
+    "createdAt": "2025-05-19T12:31:22.199Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-3",
+    "companyName": "Agnikul Cosmos",
+    "industry": "SaaS",
+    "stage": "Series A",
+    "city": "Mumbai",
+    "riskLevel": "High",
+    "roi": 23,
+    "investmentAsk": 49800000,
+    "raisedPct": 61,
+    "minTicket": 700000,
+    "employeeCount": 160,
+    "foundedYear": 2014,
+    "description": "SaaS company in Mumbai with proven product-market fit, scaling its go-to-market motion and expanding the team.",
+    "financials": {
+      "revenue": 38300000,
+      "ebitdaMargin": 27,
+      "burnRate": 1000000,
+      "valuation": 486400000
+    },
+    "riskFactors": [
+      "Regulatory changes",
+      "Execution risk"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 11847420
+      },
+      {
+        "month": 2,
+        "value": 14111962
+      },
+      {
+        "month": 3,
+        "value": 14857604
+      },
+      {
+        "month": 4,
+        "value": 17425925
+      },
+      {
+        "month": 5,
+        "value": 18171567
+      },
+      {
+        "month": 6,
+        "value": 21043669
+      },
+      {
+        "month": 7,
+        "value": 21485531
+      },
+      {
+        "month": 8,
+        "value": 23446293
+      },
+      {
+        "month": 9,
+        "value": 26318395
+      },
+      {
+        "month": 10,
+        "value": 27671596
+      },
+      {
+        "month": 11,
+        "value": 30239918
+      },
+      {
+        "month": 12,
+        "value": 31593120
+      }
+    ],
+    "createdAt": "2024-10-19T12:31:22.199Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-4",
+    "companyName": "Zetwerk",
+    "industry": "HealthTech",
+    "stage": "Seed",
+    "city": "Mumbai",
+    "riskLevel": "Medium",
+    "roi": 18,
+    "investmentAsk": 11100000,
+    "raisedPct": 67,
+    "minTicket": 700000,
+    "employeeCount": 356,
+    "foundedYear": 2020,
+    "description": "Early-stage HealthTech startup based in Mumbai, building core product with initial traction and a focused founding team.",
+    "financials": {
+      "revenue": 2800000,
+      "ebitdaMargin": -0.1,
+      "burnRate": 6000000,
+      "valuation": 287000000
+    },
+    "riskFactors": [
+      "Market competition",
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 2826060
+      },
+      {
+        "month": 2,
+        "value": 3603565
+      },
+      {
+        "month": 3,
+        "value": 3711739
+      },
+      {
+        "month": 4,
+        "value": 3894284
+      },
+      {
+        "month": 5,
+        "value": 4894898
+      },
+      {
+        "month": 6,
+        "value": 4928703
+      },
+      {
+        "month": 7,
+        "value": 5036877
+      },
+      {
+        "month": 8,
+        "value": 5963122
+      },
+      {
+        "month": 9,
+        "value": 6294406
+      },
+      {
+        "month": 10,
+        "value": 6923171
+      },
+      {
+        "month": 11,
+        "value": 7328825
+      },
+      {
+        "month": 12,
+        "value": 7213890
+      }
+    ],
+    "createdAt": "2024-11-19T12:31:22.199Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-5",
+    "companyName": "Licious",
+    "industry": "CleanEnergy",
+    "stage": "Series A",
+    "city": "Mumbai",
+    "riskLevel": "Medium",
+    "roi": 19,
+    "investmentAsk": 34600000,
+    "raisedPct": 46,
+    "minTicket": 400000,
+    "employeeCount": 26,
+    "foundedYear": 2017,
+    "description": "CleanEnergy company in Mumbai with proven product-market fit, scaling its go-to-market motion and expanding the team.",
+    "financials": {
+      "revenue": 30700000,
+      "ebitdaMargin": 22,
+      "burnRate": 5500000,
+      "valuation": 406200000
+    },
+    "riskFactors": [
+      "Execution risk",
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 7003040
+      },
+      {
+        "month": 2,
+        "value": 6916225
+      },
+      {
+        "month": 3,
+        "value": 8102691
+      },
+      {
+        "month": 4,
+        "value": 9129996
+      },
+      {
+        "month": 5,
+        "value": 9838982
+      },
+      {
+        "month": 6,
+        "value": 10866287
+      },
+      {
+        "month": 7,
+        "value": 11097793
+      },
+      {
+        "month": 8,
+        "value": 12125098
+      },
+      {
+        "month": 9,
+        "value": 12993244
+      },
+      {
+        "month": 10,
+        "value": 13861389
+      },
+      {
+        "month": 11,
+        "value": 15366175
+      },
+      {
+        "month": 12,
+        "value": 15438520
+      }
+    ],
+    "createdAt": "2025-12-19T12:31:22.199Z",
+    "status": "Closed"
+  },
+  {
+    "id": "deal-6",
+    "companyName": "Purplle",
+    "industry": "Manufacturing",
+    "stage": "Growth",
+    "city": "Chennai",
+    "riskLevel": "Medium",
+    "roi": 15.8,
+    "investmentAsk": 31300000,
+    "raisedPct": 83,
+    "minTicket": 900000,
+    "employeeCount": 427,
+    "foundedYear": 2016,
+    "description": "Profitable Manufacturing operator in Chennai with strong recurring revenue, raising growth capital to deepen market share.",
+    "financials": {
+      "revenue": 70300000,
+      "ebitdaMargin": 20.6,
+      "burnRate": 2200000,
+      "valuation": 468900000
+    },
+    "riskFactors": [
+      "Market competition",
+      "Execution risk"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 10131810
+      },
+      {
+        "month": 2,
+        "value": 11808636
+      },
+      {
+        "month": 3,
+        "value": 14524623
+      },
+      {
+        "month": 4,
+        "value": 14642709
+      },
+      {
+        "month": 5,
+        "value": 17098905
+      },
+      {
+        "month": 6,
+        "value": 18256152
+      },
+      {
+        "month": 7,
+        "value": 19413398
+      },
+      {
+        "month": 8,
+        "value": 19271695
+      },
+      {
+        "month": 9,
+        "value": 20688731
+      },
+      {
+        "month": 10,
+        "value": 22365557
+      },
+      {
+        "month": 11,
+        "value": 24561964
+      },
+      {
+        "month": 12,
+        "value": 26498580
+      }
+    ],
+    "createdAt": "2026-03-19T12:31:22.199Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-7",
+    "companyName": "Spinny",
+    "industry": "FinTech",
+    "stage": "Series B",
+    "city": "Delhi NCR",
+    "riskLevel": "Low",
+    "roi": 13.2,
+    "investmentAsk": 36600000,
+    "raisedPct": 96,
+    "minTicket": 500000,
+    "employeeCount": 232,
+    "foundedYear": 2018,
+    "description": "Growth-stage FinTech business headquartered in Delhi NCR, accelerating revenue expansion and entering new geographies.",
+    "financials": {
+      "revenue": 12200000,
+      "ebitdaMargin": 12.7,
+      "burnRate": 1800000,
+      "valuation": 266200000
+    },
+    "riskFactors": [
+      "Market competition",
+      "Regulatory changes"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 14054400
+      },
+      {
+        "month": 2,
+        "value": 16673629
+      },
+      {
+        "month": 3,
+        "value": 16481978
+      },
+      {
+        "month": 4,
+        "value": 19101207
+      },
+      {
+        "month": 5,
+        "value": 20314996
+      },
+      {
+        "month": 6,
+        "value": 21880145
+      },
+      {
+        "month": 7,
+        "value": 24850735
+      },
+      {
+        "month": 8,
+        "value": 27118604
+      },
+      {
+        "month": 9,
+        "value": 29737833
+      },
+      {
+        "month": 10,
+        "value": 32005702
+      },
+      {
+        "month": 11,
+        "value": 34273571
+      },
+      {
+        "month": 12,
+        "value": 36190080
+      }
+    ],
+    "createdAt": "2024-11-19T12:31:22.199Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-8",
+    "companyName": "Slice",
+    "industry": "HealthTech",
+    "stage": "Series B",
+    "city": "Bengaluru",
+    "riskLevel": "High",
+    "roi": 21.7,
+    "investmentAsk": 43700000,
+    "raisedPct": 49,
+    "minTicket": 200000,
+    "employeeCount": 52,
+    "foundedYear": 2022,
+    "description": "Growth-stage HealthTech business headquartered in Bengaluru, accelerating revenue expansion and entering new geographies.",
+    "financials": {
+      "revenue": 53600000,
+      "ebitdaMargin": 15.2,
+      "burnRate": 5900000,
+      "valuation": 13000000
+    },
+    "riskFactors": [
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 7708680
+      },
+      {
+        "month": 2,
+        "value": 10375572
+      },
+      {
+        "month": 3,
+        "value": 10044644
+      },
+      {
+        "month": 4,
+        "value": 11855015
+      },
+      {
+        "month": 5,
+        "value": 12594737
+      },
+      {
+        "month": 6,
+        "value": 14833369
+      },
+      {
+        "month": 7,
+        "value": 15787221
+      },
+      {
+        "month": 8,
+        "value": 15884553
+      },
+      {
+        "month": 9,
+        "value": 18979705
+      },
+      {
+        "month": 10,
+        "value": 19719426
+      },
+      {
+        "month": 11,
+        "value": 20673278
+      },
+      {
+        "month": 12,
+        "value": 22055390
+      }
+    ],
+    "createdAt": "2025-08-19T12:31:22.199Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-9",
+    "companyName": "Groww",
+    "industry": "AgriTech",
+    "stage": "Series A",
+    "city": "Chennai",
+    "riskLevel": "High",
+    "roi": 43.8,
+    "investmentAsk": 14000000,
+    "raisedPct": 57,
+    "minTicket": 700000,
+    "employeeCount": 433,
+    "foundedYear": 2019,
+    "description": "AgriTech company in Chennai with proven product-market fit, scaling its go-to-market motion and expanding the team.",
+    "financials": {
+      "revenue": 70400000,
+      "ebitdaMargin": 8.6,
+      "burnRate": 2200000,
+      "valuation": 267400000
+    },
+    "riskFactors": [
+      "Market competition",
+      "Regulatory changes",
+      "Execution risk",
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 3511200
+      },
+      {
+        "month": 2,
+        "value": 3786873
+      },
+      {
+        "month": 3,
+        "value": 4142345
+      },
+      {
+        "month": 4,
+        "value": 4737218
+      },
+      {
+        "month": 5,
+        "value": 4773491
+      },
+      {
+        "month": 6,
+        "value": 5368364
+      },
+      {
+        "month": 7,
+        "value": 6043036
+      },
+      {
+        "month": 8,
+        "value": 6238909
+      },
+      {
+        "month": 9,
+        "value": 6833782
+      },
+      {
+        "month": 10,
+        "value": 7189255
+      },
+      {
+        "month": 11,
+        "value": 7544727
+      },
+      {
+        "month": 12,
+        "value": 8379000
+      }
+    ],
+    "createdAt": "2024-11-19T12:31:22.199Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-10",
+    "companyName": "Razorpay",
+    "industry": "EdTech",
+    "stage": "Series C",
+    "city": "Hyderabad",
+    "riskLevel": "High",
+    "roi": 32.2,
+    "investmentAsk": 14500000,
+    "raisedPct": 67,
+    "minTicket": 100000,
+    "employeeCount": 88,
+    "foundedYear": 2022,
+    "description": "Late-stage EdTech leader in Hyderabad, optimising unit economics and preparing for a potential public market event.",
+    "financials": {
+      "revenue": 66300000,
+      "ebitdaMargin": 27.7,
+      "burnRate": 4200000,
+      "valuation": 44200000
+    },
+    "riskFactors": [
+      "Execution risk"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 4080300
+      },
+      {
+        "month": 2,
+        "value": 4610209
+      },
+      {
+        "month": 3,
+        "value": 4654368
+      },
+      {
+        "month": 4,
+        "value": 5767177
+      },
+      {
+        "month": 5,
+        "value": 6394236
+      },
+      {
+        "month": 6,
+        "value": 6535545
+      },
+      {
+        "month": 7,
+        "value": 7065455
+      },
+      {
+        "month": 8,
+        "value": 7206764
+      },
+      {
+        "month": 9,
+        "value": 8125273
+      },
+      {
+        "month": 10,
+        "value": 9043782
+      },
+      {
+        "month": 11,
+        "value": 9379391
+      },
+      {
+        "month": 12,
+        "value": 9617850
+      }
+    ],
+    "createdAt": "2025-01-19T12:31:22.199Z",
+    "status": "Closed"
+  },
+  {
+    "id": "deal-11",
+    "companyName": "Meesho",
+    "industry": "Logistics",
+    "stage": "Seed",
+    "city": "Pune",
+    "riskLevel": "High",
+    "roi": 42.2,
+    "investmentAsk": 17900000,
+    "raisedPct": 19,
+    "minTicket": 300000,
+    "employeeCount": 119,
+    "foundedYear": 2012,
+    "description": "Early-stage Logistics startup based in Pune, building core product with initial traction and a focused founding team.",
+    "financials": {
+      "revenue": 27700000,
+      "ebitdaMargin": 19.2,
+      "burnRate": 400000,
+      "valuation": 367900000
+    },
+    "riskFactors": [
+      "Market competition",
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 1258370
+      },
+      {
+        "month": 2,
+        "value": 1545909
+      },
+      {
+        "month": 3,
+        "value": 1663398
+      },
+      {
+        "month": 4,
+        "value": 1848907
+      },
+      {
+        "month": 5,
+        "value": 2170456
+      },
+      {
+        "month": 6,
+        "value": 2287945
+      },
+      {
+        "month": 7,
+        "value": 2473455
+      },
+      {
+        "month": 8,
+        "value": 2692974
+      },
+      {
+        "month": 9,
+        "value": 2708433
+      },
+      {
+        "month": 10,
+        "value": 3132012
+      },
+      {
+        "month": 11,
+        "value": 3283511
+      },
+      {
+        "month": 12,
+        "value": 3537040
+      }
+    ],
+    "createdAt": "2025-05-19T12:31:22.199Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-12",
+    "companyName": "Nykaa Fashion",
+    "industry": "HealthTech",
+    "stage": "Growth",
+    "city": "Hyderabad",
+    "riskLevel": "Low",
+    "roi": 14.2,
+    "investmentAsk": 22100000,
+    "raisedPct": 88,
+    "minTicket": 800000,
+    "employeeCount": 30,
+    "foundedYear": 2012,
+    "description": "Profitable HealthTech operator in Hyderabad with strong recurring revenue, raising growth capital to deepen market share.",
+    "financials": {
+      "revenue": 4200000,
+      "ebitdaMargin": 4.7,
+      "burnRate": 4300000,
+      "valuation": 381000000
+    },
+    "riskFactors": [
+      "Regulatory changes"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 7779200
+      },
+      {
+        "month": 2,
+        "value": 9812400
+      },
+      {
+        "month": 3,
+        "value": 9317360
+      },
+      {
+        "month": 4,
+        "value": 10183680
+      },
+      {
+        "month": 5,
+        "value": 12216880
+      },
+      {
+        "month": 6,
+        "value": 13472160
+      },
+      {
+        "month": 7,
+        "value": 13560560
+      },
+      {
+        "month": 8,
+        "value": 15788240
+      },
+      {
+        "month": 9,
+        "value": 15682160
+      },
+      {
+        "month": 10,
+        "value": 16548480
+      },
+      {
+        "month": 11,
+        "value": 18776160
+      },
+      {
+        "month": 12,
+        "value": 19642480
+      }
+    ],
+    "createdAt": "2025-01-19T12:31:22.199Z",
+    "status": "Closing Soon"
+  },
+  {
+    "id": "deal-13",
+    "companyName": "Delhivery Express",
+    "industry": "SaaS",
+    "stage": "Series B",
+    "city": "Pune",
+    "riskLevel": "Low",
+    "roi": 14.8,
+    "investmentAsk": 5300000,
+    "raisedPct": 22,
+    "minTicket": 500000,
+    "employeeCount": 22,
+    "foundedYear": 2014,
+    "description": "Growth-stage SaaS business headquartered in Pune, accelerating revenue expansion and entering new geographies.",
+    "financials": {
+      "revenue": 20500000,
+      "ebitdaMargin": 12.7,
+      "burnRate": 400000,
+      "valuation": 333600000
+    },
+    "riskFactors": [
+      "Regulatory changes",
+      "Execution risk",
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 431420
+      },
+      {
+        "month": 2,
+        "value": 530000
+      },
+      {
+        "month": 3,
+        "value": 593600
+      },
+      {
+        "month": 4,
+        "value": 668860
+      },
+      {
+        "month": 5,
+        "value": 720800
+      },
+      {
+        "month": 6,
+        "value": 807720
+      },
+      {
+        "month": 7,
+        "value": 813020
+      },
+      {
+        "month": 8,
+        "value": 969900
+      },
+      {
+        "month": 9,
+        "value": 1010180
+      },
+      {
+        "month": 10,
+        "value": 1015480
+      },
+      {
+        "month": 11,
+        "value": 1067420
+      },
+      {
+        "month": 12,
+        "value": 1166000
+      }
+    ],
+    "createdAt": "2024-08-19T12:31:22.199Z",
+    "status": "Closed"
+  },
+  {
+    "id": "deal-14",
+    "companyName": "Moglix",
+    "industry": "FinTech",
+    "stage": "Seed",
+    "city": "Hyderabad",
+    "riskLevel": "Medium",
+    "roi": 20.6,
+    "investmentAsk": 24600000,
+    "raisedPct": 56,
+    "minTicket": 500000,
+    "employeeCount": 224,
+    "foundedYear": 2018,
+    "description": "Early-stage FinTech startup based in Hyderabad, building core product with initial traction and a focused founding team.",
+    "financials": {
+      "revenue": 57300000,
+      "ebitdaMargin": 16.8,
+      "burnRate": 5700000,
+      "valuation": 416900000
+    },
+    "riskFactors": [
+      "Execution risk"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 5510400
+      },
+      {
+        "month": 2,
+        "value": 6399578
+      },
+      {
+        "month": 3,
+        "value": 6324436
+      },
+      {
+        "month": 4,
+        "value": 8040175
+      },
+      {
+        "month": 5,
+        "value": 7827273
+      },
+      {
+        "month": 6,
+        "value": 9543011
+      },
+      {
+        "month": 7,
+        "value": 9605629
+      },
+      {
+        "month": 8,
+        "value": 10632567
+      },
+      {
+        "month": 9,
+        "value": 11797265
+      },
+      {
+        "month": 10,
+        "value": 12824204
+      },
+      {
+        "month": 11,
+        "value": 12749062
+      },
+      {
+        "month": 12,
+        "value": 13913760
+      }
+    ],
+    "createdAt": "2025-09-19T12:31:22.199Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-15",
+    "companyName": "Udaan Trade",
+    "industry": "E-Commerce",
+    "stage": "Series A",
+    "city": "Ahmedabad",
+    "riskLevel": "High",
+    "roi": 33.9,
+    "investmentAsk": 30900000,
+    "raisedPct": 87,
+    "minTicket": 500000,
+    "employeeCount": 462,
+    "foundedYear": 2016,
+    "description": "E-Commerce company in Ahmedabad with proven product-market fit, scaling its go-to-market motion and expanding the team.",
+    "financials": {
+      "revenue": 30300000,
+      "ebitdaMargin": 22.6,
+      "burnRate": 500000,
+      "valuation": 70700000
+    },
+    "riskFactors": [
+      "Regulatory changes",
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 12097350
+      },
+      {
+        "month": 2,
+        "value": 13563695
+      },
+      {
+        "month": 3,
+        "value": 15030041
+      },
+      {
+        "month": 4,
+        "value": 15958726
+      },
+      {
+        "month": 5,
+        "value": 17962732
+      },
+      {
+        "month": 6,
+        "value": 18891417
+      },
+      {
+        "month": 7,
+        "value": 18744783
+      },
+      {
+        "month": 8,
+        "value": 19942298
+      },
+      {
+        "month": 9,
+        "value": 23828114
+      },
+      {
+        "month": 10,
+        "value": 22606159
+      },
+      {
+        "month": 11,
+        "value": 25416655
+      },
+      {
+        "month": 12,
+        "value": 27958320
+      }
+    ],
+    "createdAt": "2025-04-19T12:31:22.199Z",
+    "status": "Closed"
+  },
+  {
+    "id": "deal-16",
+    "companyName": "Cred Circle",
+    "industry": "CleanEnergy",
+    "stage": "Series C",
+    "city": "Ahmedabad",
+    "riskLevel": "High",
+    "roi": 38.5,
+    "investmentAsk": 1800000,
+    "raisedPct": 72,
+    "minTicket": 500000,
+    "employeeCount": 300,
+    "foundedYear": 2014,
+    "description": "Late-stage CleanEnergy leader in Ahmedabad, optimising unit economics and preparing for a potential public market event.",
+    "financials": {
+      "revenue": 13900000,
+      "ebitdaMargin": 33.9,
+      "burnRate": 1300000,
+      "valuation": 340300000
+    },
+    "riskFactors": [
+      "Market competition",
+      "Regulatory changes",
+      "Execution risk",
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 492480
+      },
+      {
+        "month": 2,
+        "value": 602051
+      },
+      {
+        "month": 3,
+        "value": 711622
+      },
+      {
+        "month": 4,
+        "value": 730473
+      },
+      {
+        "month": 5,
+        "value": 788204
+      },
+      {
+        "month": 6,
+        "value": 910735
+      },
+      {
+        "month": 7,
+        "value": 955505
+      },
+      {
+        "month": 8,
+        "value": 987316
+      },
+      {
+        "month": 9,
+        "value": 1083927
+      },
+      {
+        "month": 10,
+        "value": 1154618
+      },
+      {
+        "month": 11,
+        "value": 1290109
+      },
+      {
+        "month": 12,
+        "value": 1257120
+      }
+    ],
+    "createdAt": "2024-11-19T12:31:22.199Z",
+    "status": "Closed"
+  },
+  {
+    "id": "deal-17",
+    "companyName": "Khatabook",
+    "industry": "Real Estate",
+    "stage": "Series B",
+    "city": "Ahmedabad",
+    "riskLevel": "Low",
+    "roi": 8.5,
+    "investmentAsk": 5700000,
+    "raisedPct": 92,
+    "minTicket": 600000,
+    "employeeCount": 210,
+    "foundedYear": 2017,
+    "description": "Growth-stage Real Estate business headquartered in Ahmedabad, accelerating revenue expansion and entering new geographies.",
+    "financials": {
+      "revenue": 16000000,
+      "ebitdaMargin": -3.9,
+      "burnRate": 4300000,
+      "valuation": 366800000
+    },
+    "riskFactors": [
+      "Regulatory changes",
+      "Execution risk"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 1835400
+      },
+      {
+        "month": 2,
+        "value": 2383636
+      },
+      {
+        "month": 3,
+        "value": 2459913
+      },
+      {
+        "month": 4,
+        "value": 3060589
+      },
+      {
+        "month": 5,
+        "value": 3294185
+      },
+      {
+        "month": 6,
+        "value": 3265582
+      },
+      {
+        "month": 7,
+        "value": 3761378
+      },
+      {
+        "month": 8,
+        "value": 4257175
+      },
+      {
+        "month": 9,
+        "value": 4281011
+      },
+      {
+        "month": 10,
+        "value": 4514607
+      },
+      {
+        "month": 11,
+        "value": 5062844
+      },
+      {
+        "month": 12,
+        "value": 5348880
+      }
+    ],
+    "createdAt": "2026-08-19T12:31:22.199Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-18",
+    "companyName": "OkCredit",
+    "industry": "CleanEnergy",
+    "stage": "Growth",
+    "city": "Bengaluru",
+    "riskLevel": "Medium",
+    "roi": 25.7,
+    "investmentAsk": 44700000,
+    "raisedPct": 72,
+    "minTicket": 1000000,
+    "employeeCount": 157,
+    "foundedYear": 2017,
+    "description": "Profitable CleanEnergy operator in Bengaluru with strong recurring revenue, raising growth capital to deepen market share.",
+    "financials": {
+      "revenue": 23400000,
+      "ebitdaMargin": 32.5,
+      "burnRate": 3800000,
+      "valuation": 159300000
+    },
+    "riskFactors": [
+      "Market competition"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 14160960
+      },
+      {
+        "month": 2,
+        "value": 14629091
+      },
+      {
+        "month": 3,
+        "value": 17671942
+      },
+      {
+        "month": 4,
+        "value": 17174553
+      },
+      {
+        "month": 5,
+        "value": 18930044
+      },
+      {
+        "month": 6,
+        "value": 21007375
+      },
+      {
+        "month": 7,
+        "value": 25015745
+      },
+      {
+        "month": 8,
+        "value": 25162036
+      },
+      {
+        "month": 9,
+        "value": 28526727
+      },
+      {
+        "month": 10,
+        "value": 27063818
+      },
+      {
+        "month": 11,
+        "value": 31072189
+      },
+      {
+        "month": 12,
+        "value": 32505840
+      }
+    ],
+    "createdAt": "2025-12-19T12:31:22.199Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-19",
+    "companyName": "Juspay",
+    "industry": "Manufacturing",
+    "stage": "Series C",
+    "city": "Pune",
+    "riskLevel": "Medium",
+    "roi": 20.5,
+    "investmentAsk": 44500000,
+    "raisedPct": 63,
+    "minTicket": 100000,
+    "employeeCount": 232,
+    "foundedYear": 2015,
+    "description": "Late-stage Manufacturing leader in Pune, optimising unit economics and preparing for a potential public market event.",
+    "financials": {
+      "revenue": 17600000,
+      "ebitdaMargin": 2.5,
+      "burnRate": 3800000,
+      "valuation": 171400000
+    },
+    "riskFactors": [
+      "Regulatory changes",
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 10933650
+      },
+      {
+        "month": 2,
+        "value": 13023532
+      },
+      {
+        "month": 3,
+        "value": 14272364
+      },
+      {
+        "month": 4,
+        "value": 16081895
+      },
+      {
+        "month": 5,
+        "value": 17891427
+      },
+      {
+        "month": 6,
+        "value": 19140259
+      },
+      {
+        "month": 7,
+        "value": 20108741
+      },
+      {
+        "month": 8,
+        "value": 21077223
+      },
+      {
+        "month": 9,
+        "value": 22045705
+      },
+      {
+        "month": 10,
+        "value": 25537336
+      },
+      {
+        "month": 11,
+        "value": 26225468
+      },
+      {
+        "month": 12,
+        "value": 27474300
+      }
+    ],
+    "createdAt": "2024-11-19T12:31:22.199Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-20",
+    "companyName": "Setu API",
+    "industry": "AgriTech",
+    "stage": "Series B",
+    "city": "Hyderabad",
+    "riskLevel": "Medium",
+    "roi": 24.6,
+    "investmentAsk": 43100000,
+    "raisedPct": 96,
+    "minTicket": 600000,
+    "employeeCount": 488,
+    "foundedYear": 2017,
+    "description": "Growth-stage AgriTech business headquartered in Hyderabad, accelerating revenue expansion and entering new geographies.",
+    "financials": {
+      "revenue": 72100000,
+      "ebitdaMargin": 29.8,
+      "burnRate": 700000,
+      "valuation": 114200000
+    },
+    "riskFactors": [
+      "Market competition",
+      "Execution risk",
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 15309120
+      },
+      {
+        "month": 2,
+        "value": 19634793
+      },
+      {
+        "month": 3,
+        "value": 21477905
+      },
+      {
+        "month": 4,
+        "value": 24562298
+      },
+      {
+        "month": 5,
+        "value": 27232931
+      },
+      {
+        "month": 6,
+        "value": 27421004
+      },
+      {
+        "month": 7,
+        "value": 29677876
+      },
+      {
+        "month": 8,
+        "value": 31107229
+      },
+      {
+        "month": 9,
+        "value": 36260422
+      },
+      {
+        "month": 10,
+        "value": 37276015
+      },
+      {
+        "month": 11,
+        "value": 37877847
+      },
+      {
+        "month": 12,
+        "value": 39307200
+      }
+    ],
+    "createdAt": "2025-09-19T12:31:22.199Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-21",
+    "companyName": "Yulu Bikes",
+    "industry": "EdTech",
+    "stage": "Series A",
+    "city": "Ahmedabad",
+    "riskLevel": "Medium",
+    "roi": 18,
+    "investmentAsk": 32600000,
+    "raisedPct": 88,
+    "minTicket": 600000,
+    "employeeCount": 228,
+    "foundedYear": 2019,
+    "description": "EdTech company in Ahmedabad with proven product-market fit, scaling its go-to-market motion and expanding the team.",
+    "financials": {
+      "revenue": 35400000,
+      "ebitdaMargin": 5.7,
+      "burnRate": 4500000,
+      "valuation": 147200000
+    },
+    "riskFactors": [
+      "Market competition",
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 10614560
+      },
+      {
+        "month": 2,
+        "value": 13326880
+      },
+      {
+        "month": 3,
+        "value": 14604800
+      },
+      {
+        "month": 4,
+        "value": 16169600
+      },
+      {
+        "month": 5,
+        "value": 18308160
+      },
+      {
+        "month": 6,
+        "value": 19586080
+      },
+      {
+        "month": 7,
+        "value": 20577120
+      },
+      {
+        "month": 8,
+        "value": 23863200
+      },
+      {
+        "month": 9,
+        "value": 23132960
+      },
+      {
+        "month": 10,
+        "value": 25271520
+      },
+      {
+        "month": 11,
+        "value": 25688800
+      },
+      {
+        "month": 12,
+        "value": 27827360
+      }
+    ],
+    "createdAt": "2024-11-19T12:31:22.199Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-22",
+    "companyName": "Ola Electric",
+    "industry": "HealthTech",
+    "stage": "Seed",
+    "city": "Jaipur",
+    "riskLevel": "High",
+    "roi": 21.1,
+    "investmentAsk": 37900000,
+    "raisedPct": 62,
+    "minTicket": 800000,
+    "employeeCount": 119,
+    "foundedYear": 2022,
+    "description": "Early-stage HealthTech startup based in Jaipur, building core product with initial traction and a focused founding team.",
+    "financials": {
+      "revenue": 63500000,
+      "ebitdaMargin": 33.9,
+      "burnRate": 5100000,
+      "valuation": 443900000
+    },
+    "riskFactors": [
+      "Regulatory changes",
+      "Execution risk",
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 9634180
+      },
+      {
+        "month": 2,
+        "value": 11620829
+      },
+      {
+        "month": 3,
+        "value": 11257678
+      },
+      {
+        "month": 4,
+        "value": 13949267
+      },
+      {
+        "month": 5,
+        "value": 13821096
+      },
+      {
+        "month": 6,
+        "value": 16982645
+      },
+      {
+        "month": 7,
+        "value": 17089455
+      },
+      {
+        "month": 8,
+        "value": 18136184
+      },
+      {
+        "month": 9,
+        "value": 18477973
+      },
+      {
+        "month": 10,
+        "value": 20699602
+      },
+      {
+        "month": 11,
+        "value": 21276371
+      },
+      {
+        "month": 12,
+        "value": 23263020
+      }
+    ],
+    "createdAt": "2026-06-19T12:31:22.199Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-23",
+    "companyName": "Bounce Infinity",
+    "industry": "FinTech",
+    "stage": "Series A",
+    "city": "Jaipur",
+    "riskLevel": "High",
+    "roi": 42.7,
+    "investmentAsk": 46700000,
+    "raisedPct": 30,
+    "minTicket": 1000000,
+    "employeeCount": 281,
+    "foundedYear": 2021,
+    "description": "FinTech company in Jaipur with proven product-market fit, scaling its go-to-market motion and expanding the team.",
+    "financials": {
+      "revenue": 3600000,
+      "ebitdaMargin": 31.7,
+      "burnRate": 2200000,
+      "valuation": 476300000
+    },
+    "riskFactors": [
+      "Market competition",
+      "Regulatory changes"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 4903500
+      },
+      {
+        "month": 2,
+        "value": 7068682
+      },
+      {
+        "month": 3,
+        "value": 7412564
+      },
+      {
+        "month": 4,
+        "value": 8036645
+      },
+      {
+        "month": 5,
+        "value": 8100327
+      },
+      {
+        "month": 6,
+        "value": 9565009
+      },
+      {
+        "month": 7,
+        "value": 10469291
+      },
+      {
+        "month": 8,
+        "value": 11373573
+      },
+      {
+        "month": 9,
+        "value": 11016955
+      },
+      {
+        "month": 10,
+        "value": 12901936
+      },
+      {
+        "month": 11,
+        "value": 12825518
+      },
+      {
+        "month": 12,
+        "value": 14010000
+      }
+    ],
+    "createdAt": "2026-05-19T12:31:22.200Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-24",
+    "companyName": "Rapido Moto",
+    "industry": "FinTech",
+    "stage": "Series B",
+    "city": "Delhi NCR",
+    "riskLevel": "Medium",
+    "roi": 20.5,
+    "investmentAsk": 30400000,
+    "raisedPct": 69,
+    "minTicket": 500000,
+    "employeeCount": 179,
+    "foundedYear": 2018,
+    "description": "Growth-stage FinTech business headquartered in Delhi NCR, accelerating revenue expansion and entering new geographies.",
+    "financials": {
+      "revenue": 50000000,
+      "ebitdaMargin": 19.2,
+      "burnRate": 4000000,
+      "valuation": 439300000
+    },
+    "riskFactors": [
+      "Market competition",
+      "Execution risk"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 7551360
+      },
+      {
+        "month": 2,
+        "value": 10373585
+      },
+      {
+        "month": 3,
+        "value": 11098211
+      },
+      {
+        "month": 4,
+        "value": 12032596
+      },
+      {
+        "month": 5,
+        "value": 12757222
+      },
+      {
+        "month": 6,
+        "value": 14740407
+      },
+      {
+        "month": 7,
+        "value": 14625993
+      },
+      {
+        "month": 8,
+        "value": 16189658
+      },
+      {
+        "month": 9,
+        "value": 16704524
+      },
+      {
+        "month": 10,
+        "value": 19526749
+      },
+      {
+        "month": 11,
+        "value": 19202575
+      },
+      {
+        "month": 12,
+        "value": 20346720
+      }
+    ],
+    "createdAt": "2025-06-19T12:31:22.200Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-25",
+    "companyName": "Porter Logistics",
+    "industry": "Logistics",
+    "stage": "Series C",
+    "city": "Delhi NCR",
+    "riskLevel": "Medium",
+    "roi": 16.3,
+    "investmentAsk": 49000000,
+    "raisedPct": 93,
+    "minTicket": 400000,
+    "employeeCount": 138,
+    "foundedYear": 2019,
+    "description": "Late-stage Logistics leader in Delhi NCR, optimising unit economics and preparing for a potential public market event.",
+    "financials": {
+      "revenue": 2900000,
+      "ebitdaMargin": 21.9,
+      "burnRate": 1100000,
+      "valuation": 130100000
+    },
+    "riskFactors": [
+      "Regulatory changes",
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 20050800
+      },
+      {
+        "month": 2,
+        "value": 22536436
+      },
+      {
+        "month": 3,
+        "value": 21376473
+      },
+      {
+        "month": 4,
+        "value": 25684909
+      },
+      {
+        "month": 5,
+        "value": 29993345
+      },
+      {
+        "month": 6,
+        "value": 29744782
+      },
+      {
+        "month": 7,
+        "value": 33141818
+      },
+      {
+        "month": 8,
+        "value": 36994555
+      },
+      {
+        "month": 9,
+        "value": 37201691
+      },
+      {
+        "month": 10,
+        "value": 41510127
+      },
+      {
+        "month": 11,
+        "value": 42628664
+      },
+      {
+        "month": 12,
+        "value": 47848500
+      }
+    ],
+    "createdAt": "2025-10-19T12:31:22.200Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-26",
+    "companyName": "Shiprocket",
+    "industry": "E-Commerce",
+    "stage": "Series C",
+    "city": "Ahmedabad",
+    "riskLevel": "Medium",
+    "roi": 21.7,
+    "investmentAsk": 30000000,
+    "raisedPct": 37,
+    "minTicket": 600000,
+    "employeeCount": 494,
+    "foundedYear": 2013,
+    "description": "Late-stage E-Commerce leader in Ahmedabad, optimising unit economics and preparing for a potential public market event.",
+    "financials": {
+      "revenue": 40900000,
+      "ebitdaMargin": 7.5,
+      "burnRate": 5200000,
+      "valuation": 127500000
+    },
+    "riskFactors": [
+      "Regulatory changes"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 4884000
+      },
+      {
+        "month": 2,
+        "value": 5267455
+      },
+      {
+        "month": 3,
+        "value": 5872909
+      },
+      {
+        "month": 4,
+        "value": 6256364
+      },
+      {
+        "month": 5,
+        "value": 6750818
+      },
+      {
+        "month": 6,
+        "value": 7578273
+      },
+      {
+        "month": 7,
+        "value": 8627727
+      },
+      {
+        "month": 8,
+        "value": 8456182
+      },
+      {
+        "month": 9,
+        "value": 9172636
+      },
+      {
+        "month": 10,
+        "value": 9778091
+      },
+      {
+        "month": 11,
+        "value": 10272545
+      },
+      {
+        "month": 12,
+        "value": 11322000
+      }
+    ],
+    "createdAt": "2025-01-19T12:31:22.200Z",
+    "status": "Closing Soon"
+  },
+  {
+    "id": "deal-27",
+    "companyName": "Ecom Express",
+    "industry": "AgriTech",
+    "stage": "Series C",
+    "city": "Pune",
+    "riskLevel": "Low",
+    "roi": 9.4,
+    "investmentAsk": 19800000,
+    "raisedPct": 97,
+    "minTicket": 900000,
+    "employeeCount": 399,
+    "foundedYear": 2016,
+    "description": "Late-stage AgriTech leader in Pune, optimising unit economics and preparing for a potential public market event.",
+    "financials": {
+      "revenue": 73100000,
+      "ebitdaMargin": 8.3,
+      "burnRate": 5800000,
+      "valuation": 409900000
+    },
+    "riskFactors": [
+      "Regulatory changes",
+      "Execution risk",
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 8066520
+      },
+      {
+        "month": 2,
+        "value": 9498240
+      },
+      {
+        "month": 3,
+        "value": 10353780
+      },
+      {
+        "month": 4,
+        "value": 10441080
+      },
+      {
+        "month": 5,
+        "value": 12448980
+      },
+      {
+        "month": 6,
+        "value": 12728340
+      },
+      {
+        "month": 7,
+        "value": 13583880
+      },
+      {
+        "month": 8,
+        "value": 14247360
+      },
+      {
+        "month": 9,
+        "value": 16447320
+      },
+      {
+        "month": 10,
+        "value": 17686980
+      },
+      {
+        "month": 11,
+        "value": 18926640
+      },
+      {
+        "month": 12,
+        "value": 19206000
+      }
+    ],
+    "createdAt": "2025-08-19T12:31:22.200Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-28",
+    "companyName": "Shadowfax",
+    "industry": "HealthTech",
+    "stage": "Series C",
+    "city": "Bengaluru",
+    "riskLevel": "High",
+    "roi": 29.8,
+    "investmentAsk": 28800000,
+    "raisedPct": 88,
+    "minTicket": 400000,
+    "employeeCount": 108,
+    "foundedYear": 2021,
+    "description": "Late-stage HealthTech leader in Bengaluru, optimising unit economics and preparing for a potential public market event.",
+    "financials": {
+      "revenue": 51600000,
+      "ebitdaMargin": 7.4,
+      "burnRate": 4600000,
+      "valuation": 89200000
+    },
+    "riskFactors": [
+      "Market competition",
+      "Execution risk"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 9884160
+      },
+      {
+        "month": 2,
+        "value": 11520000
+      },
+      {
+        "month": 3,
+        "value": 11635200
+      },
+      {
+        "month": 4,
+        "value": 13777920
+      },
+      {
+        "month": 5,
+        "value": 16934400
+      },
+      {
+        "month": 6,
+        "value": 18316800
+      },
+      {
+        "month": 7,
+        "value": 18685440
+      },
+      {
+        "month": 8,
+        "value": 19814400
+      },
+      {
+        "month": 9,
+        "value": 20436480
+      },
+      {
+        "month": 10,
+        "value": 21565440
+      },
+      {
+        "month": 11,
+        "value": 24975360
+      },
+      {
+        "month": 12,
+        "value": 24837120
+      }
+    ],
+    "createdAt": "2025-10-19T12:31:22.200Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-29",
+    "companyName": "Xpressbees",
+    "industry": "E-Commerce",
+    "stage": "Series A",
+    "city": "Hyderabad",
+    "riskLevel": "Medium",
+    "roi": 21.9,
+    "investmentAsk": 11600000,
+    "raisedPct": 72,
+    "minTicket": 600000,
+    "employeeCount": 265,
+    "foundedYear": 2014,
+    "description": "E-Commerce company in Hyderabad with proven product-market fit, scaling its go-to-market motion and expanding the team.",
+    "financials": {
+      "revenue": 700000,
+      "ebitdaMargin": 27.2,
+      "burnRate": 4800000,
+      "valuation": 262600000
+    },
+    "riskFactors": [
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 3424320
+      },
+      {
+        "month": 2,
+        "value": 3462284
+      },
+      {
+        "month": 3,
+        "value": 4084887
+      },
+      {
+        "month": 4,
+        "value": 4456931
+      },
+      {
+        "month": 5,
+        "value": 5497135
+      },
+      {
+        "month": 6,
+        "value": 5284538
+      },
+      {
+        "month": 7,
+        "value": 6074182
+      },
+      {
+        "month": 8,
+        "value": 6780305
+      },
+      {
+        "month": 9,
+        "value": 6818269
+      },
+      {
+        "month": 10,
+        "value": 7023273
+      },
+      {
+        "month": 11,
+        "value": 7896436
+      },
+      {
+        "month": 12,
+        "value": 8017920
+      }
+    ],
+    "createdAt": "2025-01-19T12:31:22.200Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-30",
+    "companyName": "Delhivery Plus",
+    "industry": "HealthTech",
+    "stage": "Growth",
+    "city": "Bengaluru",
+    "riskLevel": "Low",
+    "roi": 13,
+    "investmentAsk": 36800000,
+    "raisedPct": 76,
+    "minTicket": 800000,
+    "employeeCount": 40,
+    "foundedYear": 2020,
+    "description": "Profitable HealthTech operator in Bengaluru with strong recurring revenue, raising growth capital to deepen market share.",
+    "financials": {
+      "revenue": 80000000,
+      "ebitdaMargin": 24.2,
+      "burnRate": 4500000,
+      "valuation": 406400000
+    },
+    "riskFactors": [
+      "Market competition",
+      "Regulatory changes",
+      "Execution risk",
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 11187200
+      },
+      {
+        "month": 2,
+        "value": 13831447
+      },
+      {
+        "month": 3,
+        "value": 15356975
+      },
+      {
+        "month": 4,
+        "value": 16323142
+      },
+      {
+        "month": 5,
+        "value": 18408029
+      },
+      {
+        "month": 6,
+        "value": 18535156
+      },
+      {
+        "month": 7,
+        "value": 19501324
+      },
+      {
+        "month": 8,
+        "value": 20747171
+      },
+      {
+        "month": 9,
+        "value": 23391418
+      },
+      {
+        "month": 10,
+        "value": 25196625
+      },
+      {
+        "month": 11,
+        "value": 25883113
+      },
+      {
+        "month": 12,
+        "value": 29366400
+      }
+    ],
+    "createdAt": "2024-09-19T12:31:22.200Z",
+    "status": "Closed"
+  },
+  {
+    "id": "deal-31",
+    "companyName": "Vedantu",
+    "industry": "CleanEnergy",
+    "stage": "Series A",
+    "city": "Pune",
+    "riskLevel": "Medium",
+    "roi": 14.5,
+    "investmentAsk": 19000000,
+    "raisedPct": 28,
+    "minTicket": 300000,
+    "employeeCount": 293,
+    "foundedYear": 2013,
+    "description": "CleanEnergy company in Pune with proven product-market fit, scaling its go-to-market motion and expanding the team.",
+    "financials": {
+      "revenue": 67100000,
+      "ebitdaMargin": 21.3,
+      "burnRate": 4400000,
+      "valuation": 124100000
+    },
+    "riskFactors": [
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 1968400
+      },
+      {
+        "month": 2,
+        "value": 2524582
+      },
+      {
+        "month": 3,
+        "value": 2548764
+      },
+      {
+        "month": 4,
+        "value": 3158145
+      },
+      {
+        "month": 5,
+        "value": 3182327
+      },
+      {
+        "month": 6,
+        "value": 3312909
+      },
+      {
+        "month": 7,
+        "value": 3656291
+      },
+      {
+        "month": 8,
+        "value": 3999673
+      },
+      {
+        "month": 9,
+        "value": 4662255
+      },
+      {
+        "month": 10,
+        "value": 5005636
+      },
+      {
+        "month": 11,
+        "value": 4923418
+      },
+      {
+        "month": 12,
+        "value": 5213600
+      }
+    ],
+    "createdAt": "2025-02-19T12:31:22.200Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-32",
+    "companyName": "Unacademy Pro",
+    "industry": "SaaS",
+    "stage": "Seed",
+    "city": "Mumbai",
+    "riskLevel": "High",
+    "roi": 28.4,
+    "investmentAsk": 45500000,
+    "raisedPct": 95,
+    "minTicket": 300000,
+    "employeeCount": 125,
+    "foundedYear": 2013,
+    "description": "Early-stage SaaS startup based in Mumbai, building core product with initial traction and a focused founding team.",
+    "financials": {
+      "revenue": 40000000,
+      "ebitdaMargin": 5,
+      "burnRate": 3100000,
+      "valuation": 115900000
+    },
+    "riskFactors": [
+      "Regulatory changes"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 15993250
+      },
+      {
+        "month": 2,
+        "value": 18350977
+      },
+      {
+        "month": 3,
+        "value": 22005455
+      },
+      {
+        "month": 4,
+        "value": 26092182
+      },
+      {
+        "month": 5,
+        "value": 26288659
+      },
+      {
+        "month": 6,
+        "value": 30375386
+      },
+      {
+        "month": 7,
+        "value": 29707364
+      },
+      {
+        "month": 8,
+        "value": 31632841
+      },
+      {
+        "month": 9,
+        "value": 36584068
+      },
+      {
+        "month": 10,
+        "value": 38077295
+      },
+      {
+        "month": 11,
+        "value": 39138273
+      },
+      {
+        "month": 12,
+        "value": 43657250
+      }
+    ],
+    "createdAt": "2025-03-19T12:31:22.200Z",
+    "status": "Closed"
+  },
+  {
+    "id": "deal-33",
+    "companyName": "Byju's Tutor",
+    "industry": "SaaS",
+    "stage": "Seed",
+    "city": "Mumbai",
+    "riskLevel": "Low",
+    "roi": 15.2,
+    "investmentAsk": 26000000,
+    "raisedPct": 69,
+    "minTicket": 400000,
+    "employeeCount": 117,
+    "foundedYear": 2018,
+    "description": "Early-stage SaaS startup based in Mumbai, building core product with initial traction and a focused founding team.",
+    "financials": {
+      "revenue": 50600000,
+      "ebitdaMargin": 8.7,
+      "burnRate": 3900000,
+      "valuation": 111100000
+    },
+    "riskFactors": [
+      "Market competition",
+      "Execution risk",
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 6458400
+      },
+      {
+        "month": 2,
+        "value": 8154545
+      },
+      {
+        "month": 3,
+        "value": 10030091
+      },
+      {
+        "month": 4,
+        "value": 9752836
+      },
+      {
+        "month": 5,
+        "value": 10551982
+      },
+      {
+        "month": 6,
+        "value": 11530527
+      },
+      {
+        "month": 7,
+        "value": 13047273
+      },
+      {
+        "month": 8,
+        "value": 13846418
+      },
+      {
+        "month": 9,
+        "value": 14645564
+      },
+      {
+        "month": 10,
+        "value": 15982909
+      },
+      {
+        "month": 11,
+        "value": 16782055
+      },
+      {
+        "month": 12,
+        "value": 17222400
+      }
+    ],
+    "createdAt": "2026-05-19T12:31:22.200Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-34",
+    "companyName": "Classplus",
+    "industry": "Logistics",
+    "stage": "Series C",
+    "city": "Delhi NCR",
+    "riskLevel": "Medium",
+    "roi": 21.9,
+    "investmentAsk": 29000000,
+    "raisedPct": 33,
+    "minTicket": 200000,
+    "employeeCount": 284,
+    "foundedYear": 2022,
+    "description": "Late-stage Logistics leader in Delhi NCR, optimising unit economics and preparing for a potential public market event.",
+    "financials": {
+      "revenue": 18300000,
+      "ebitdaMargin": 15.3,
+      "burnRate": 2600000,
+      "valuation": 385000000
+    },
+    "riskFactors": [
+      "Market competition",
+      "Execution risk",
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 3540900
+      },
+      {
+        "month": 2,
+        "value": 4254300
+      },
+      {
+        "month": 3,
+        "value": 4872000
+      },
+      {
+        "month": 4,
+        "value": 5011200
+      },
+      {
+        "month": 5,
+        "value": 5916000
+      },
+      {
+        "month": 6,
+        "value": 6246600
+      },
+      {
+        "month": 7,
+        "value": 6672900
+      },
+      {
+        "month": 8,
+        "value": 7386300
+      },
+      {
+        "month": 9,
+        "value": 7812600
+      },
+      {
+        "month": 10,
+        "value": 8238900
+      },
+      {
+        "month": 11,
+        "value": 9335100
+      },
+      {
+        "month": 12,
+        "value": 9091500
+      }
+    ],
+    "createdAt": "2025-08-19T12:31:22.200Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-35",
+    "companyName": "Teachmint",
+    "industry": "AgriTech",
+    "stage": "Growth",
+    "city": "Chennai",
+    "riskLevel": "High",
+    "roi": 43.2,
+    "investmentAsk": 46800000,
+    "raisedPct": 79,
+    "minTicket": 100000,
+    "employeeCount": 266,
+    "foundedYear": 2013,
+    "description": "Profitable AgriTech operator in Chennai with strong recurring revenue, raising growth capital to deepen market share.",
+    "financials": {
+      "revenue": 4800000,
+      "ebitdaMargin": 9.2,
+      "burnRate": 1800000,
+      "valuation": 418100000
+    },
+    "riskFactors": [
+      "Market competition",
+      "Regulatory changes",
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 15158520
+      },
+      {
+        "month": 2,
+        "value": 15696295
+      },
+      {
+        "month": 3,
+        "value": 17712949
+      },
+      {
+        "month": 4,
+        "value": 19359884
+      },
+      {
+        "month": 5,
+        "value": 24334298
+      },
+      {
+        "month": 6,
+        "value": 25611513
+      },
+      {
+        "month": 7,
+        "value": 26888727
+      },
+      {
+        "month": 8,
+        "value": 28905382
+      },
+      {
+        "month": 9,
+        "value": 30182596
+      },
+      {
+        "month": 10,
+        "value": 33308411
+      },
+      {
+        "month": 11,
+        "value": 36434225
+      },
+      {
+        "month": 12,
+        "value": 36232560
+      }
+    ],
+    "createdAt": "2025-01-19T12:31:22.200Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-36",
+    "companyName": "Healthifyme",
+    "industry": "Logistics",
+    "stage": "Seed",
+    "city": "Ahmedabad",
+    "riskLevel": "Low",
+    "roi": 11.9,
+    "investmentAsk": 40000000,
+    "raisedPct": 76,
+    "minTicket": 200000,
+    "employeeCount": 27,
+    "foundedYear": 2022,
+    "description": "Early-stage Logistics startup based in Ahmedabad, building core product with initial traction and a focused founding team.",
+    "financials": {
+      "revenue": 36400000,
+      "ebitdaMargin": -5.6,
+      "burnRate": 4500000,
+      "valuation": 481500000
+    },
+    "riskFactors": [],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 11552000
+      },
+      {
+        "month": 2,
+        "value": 12906182
+      },
+      {
+        "month": 3,
+        "value": 14260364
+      },
+      {
+        "month": 4,
+        "value": 17134545
+      },
+      {
+        "month": 5,
+        "value": 17880727
+      },
+      {
+        "month": 6,
+        "value": 21362909
+      },
+      {
+        "month": 7,
+        "value": 22413091
+      },
+      {
+        "month": 8,
+        "value": 24071273
+      },
+      {
+        "month": 9,
+        "value": 26641455
+      },
+      {
+        "month": 10,
+        "value": 27387636
+      },
+      {
+        "month": 11,
+        "value": 29349818
+      },
+      {
+        "month": 12,
+        "value": 29792000
+      }
+    ],
+    "createdAt": "2024-12-19T12:31:22.200Z",
+    "status": "Closed"
+  },
+  {
+    "id": "deal-37",
+    "companyName": "Pristyn Care",
+    "industry": "SaaS",
+    "stage": "Series B",
+    "city": "Jaipur",
+    "riskLevel": "Low",
+    "roi": 9.3,
+    "investmentAsk": 4900000,
+    "raisedPct": 13,
+    "minTicket": 500000,
+    "employeeCount": 213,
+    "foundedYear": 2018,
+    "description": "Growth-stage SaaS business headquartered in Jaipur, accelerating revenue expansion and entering new geographies.",
+    "financials": {
+      "revenue": 53800000,
+      "ebitdaMargin": -1.9,
+      "burnRate": 5500000,
+      "valuation": 469500000
+    },
+    "riskFactors": [
+      "Market competition",
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 267540
+      },
+      {
+        "month": 2,
+        "value": 302285
+      },
+      {
+        "month": 3,
+        "value": 317921
+      },
+      {
+        "month": 4,
+        "value": 339926
+      },
+      {
+        "month": 5,
+        "value": 387412
+      },
+      {
+        "month": 6,
+        "value": 447637
+      },
+      {
+        "month": 7,
+        "value": 437793
+      },
+      {
+        "month": 8,
+        "value": 478908
+      },
+      {
+        "month": 9,
+        "value": 526394
+      },
+      {
+        "month": 10,
+        "value": 592989
+      },
+      {
+        "month": 11,
+        "value": 595885
+      },
+      {
+        "month": 12,
+        "value": 611520
+      }
+    ],
+    "createdAt": "2026-03-19T12:31:22.200Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-38",
+    "companyName": "Mfine Health",
+    "industry": "AgriTech",
+    "stage": "Seed",
+    "city": "Ahmedabad",
+    "riskLevel": "Medium",
+    "roi": 25.1,
+    "investmentAsk": 19600000,
+    "raisedPct": 95,
+    "minTicket": 800000,
+    "employeeCount": 371,
+    "foundedYear": 2018,
+    "description": "Early-stage AgriTech startup based in Ahmedabad, building core product with initial traction and a focused founding team.",
+    "financials": {
+      "revenue": 70500000,
+      "ebitdaMargin": -2.2,
+      "burnRate": 4800000,
+      "valuation": 216400000
+    },
+    "riskFactors": [
+      "Market competition",
+      "Regulatory changes",
+      "Execution risk",
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 8192800
+      },
+      {
+        "month": 2,
+        "value": 8277436
+      },
+      {
+        "month": 3,
+        "value": 9293073
+      },
+      {
+        "month": 4,
+        "value": 10308709
+      },
+      {
+        "month": 5,
+        "value": 11324345
+      },
+      {
+        "month": 6,
+        "value": 12526182
+      },
+      {
+        "month": 7,
+        "value": 14472818
+      },
+      {
+        "month": 8,
+        "value": 15116055
+      },
+      {
+        "month": 9,
+        "value": 15573091
+      },
+      {
+        "month": 10,
+        "value": 15657727
+      },
+      {
+        "month": 11,
+        "value": 17045764
+      },
+      {
+        "month": 12,
+        "value": 17875200
+      }
+    ],
+    "createdAt": "2026-04-19T12:31:22.200Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-39",
+    "companyName": "Practo Plus",
+    "industry": "E-Commerce",
+    "stage": "Series A",
+    "city": "Pune",
+    "riskLevel": "Low",
+    "roi": 15.1,
+    "investmentAsk": 47900000,
+    "raisedPct": 61,
+    "minTicket": 400000,
+    "employeeCount": 58,
+    "foundedYear": 2012,
+    "description": "E-Commerce company in Pune with proven product-market fit, scaling its go-to-market motion and expanding the team.",
+    "financials": {
+      "revenue": 6200000,
+      "ebitdaMargin": -2.4,
+      "burnRate": 5600000,
+      "valuation": 215300000
+    },
+    "riskFactors": [
+      "Market competition",
+      "Regulatory changes",
+      "Execution risk"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 11103220
+      },
+      {
+        "month": 2,
+        "value": 12404794
+      },
+      {
+        "month": 3,
+        "value": 15459507
+      },
+      {
+        "month": 4,
+        "value": 16761081
+      },
+      {
+        "month": 5,
+        "value": 16893895
+      },
+      {
+        "month": 6,
+        "value": 18779848
+      },
+      {
+        "month": 7,
+        "value": 21250182
+      },
+      {
+        "month": 8,
+        "value": 21675185
+      },
+      {
+        "month": 9,
+        "value": 25898659
+      },
+      {
+        "month": 10,
+        "value": 27492423
+      },
+      {
+        "month": 11,
+        "value": 27625236
+      },
+      {
+        "month": 12,
+        "value": 28634620
+      }
+    ],
+    "createdAt": "2024-09-19T12:31:22.200Z",
+    "status": "Closing Soon"
+  },
+  {
+    "id": "deal-40",
+    "companyName": "Portea Medical",
+    "industry": "SaaS",
+    "stage": "Series A",
+    "city": "Mumbai",
+    "riskLevel": "Medium",
+    "roi": 14.6,
+    "investmentAsk": 15600000,
+    "raisedPct": 21,
+    "minTicket": 800000,
+    "employeeCount": 478,
+    "foundedYear": 2015,
+    "description": "SaaS company in Mumbai with proven product-market fit, scaling its go-to-market motion and expanding the team.",
+    "financials": {
+      "revenue": 26000000,
+      "ebitdaMargin": -0.6,
+      "burnRate": 1700000,
+      "valuation": 496900000
+    },
+    "riskFactors": [],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 1408680
+      },
+      {
+        "month": 2,
+        "value": 1587371
+      },
+      {
+        "month": 3,
+        "value": 1667782
+      },
+      {
+        "month": 4,
+        "value": 1780953
+      },
+      {
+        "month": 5,
+        "value": 1959644
+      },
+      {
+        "month": 6,
+        "value": 2236615
+      },
+      {
+        "month": 7,
+        "value": 2448065
+      },
+      {
+        "month": 8,
+        "value": 2462956
+      },
+      {
+        "month": 9,
+        "value": 2870967
+      },
+      {
+        "month": 10,
+        "value": 3049658
+      },
+      {
+        "month": 11,
+        "value": 2933509
+      },
+      {
+        "month": 12,
+        "value": 3210480
+      }
+    ],
+    "createdAt": "2024-10-19T12:31:22.200Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-41",
+    "companyName": "Ninjacart",
+    "industry": "AgriTech",
+    "stage": "Series A",
+    "city": "Chennai",
+    "riskLevel": "High",
+    "roi": 26.5,
+    "investmentAsk": 16700000,
+    "raisedPct": 75,
+    "minTicket": 300000,
+    "employeeCount": 160,
+    "foundedYear": 2022,
+    "description": "AgriTech company in Chennai with proven product-market fit, scaling its go-to-market motion and expanding the team.",
+    "financials": {
+      "revenue": 24700000,
+      "ebitdaMargin": 21.3,
+      "burnRate": 2900000,
+      "valuation": 174600000
+    },
+    "riskFactors": [
+      "Regulatory changes",
+      "Execution risk",
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 5511000
+      },
+      {
+        "month": 2,
+        "value": 5693182
+      },
+      {
+        "month": 3,
+        "value": 6626864
+      },
+      {
+        "month": 4,
+        "value": 6558545
+      },
+      {
+        "month": 5,
+        "value": 8243727
+      },
+      {
+        "month": 6,
+        "value": 8425909
+      },
+      {
+        "month": 7,
+        "value": 8733341
+      },
+      {
+        "month": 8,
+        "value": 10168023
+      },
+      {
+        "month": 9,
+        "value": 10725955
+      },
+      {
+        "month": 10,
+        "value": 10657636
+      },
+      {
+        "month": 11,
+        "value": 11340818
+      },
+      {
+        "month": 12,
+        "value": 12024000
+      }
+    ],
+    "createdAt": "2026-03-19T12:31:22.200Z",
+    "status": "Closing Soon"
+  },
+  {
+    "id": "deal-42",
+    "companyName": "DeHaat Agri",
+    "industry": "FinTech",
+    "stage": "Growth",
+    "city": "Bengaluru",
+    "riskLevel": "Low",
+    "roi": 11.8,
+    "investmentAsk": 34900000,
+    "raisedPct": 18,
+    "minTicket": 200000,
+    "employeeCount": 471,
+    "foundedYear": 2018,
+    "description": "Profitable FinTech operator in Bengaluru with strong recurring revenue, raising growth capital to deepen market share.",
+    "financials": {
+      "revenue": 31600000,
+      "ebitdaMargin": 5.2,
+      "burnRate": 1300000,
+      "valuation": 459100000
+    },
+    "riskFactors": [
+      "Market competition",
+      "Execution risk"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 2575620
+      },
+      {
+        "month": 2,
+        "value": 3043915
+      },
+      {
+        "month": 3,
+        "value": 3260929
+      },
+      {
+        "month": 4,
+        "value": 3540764
+      },
+      {
+        "month": 5,
+        "value": 4134698
+      },
+      {
+        "month": 6,
+        "value": 4037613
+      },
+      {
+        "month": 7,
+        "value": 4254627
+      },
+      {
+        "month": 8,
+        "value": 5037022
+      },
+      {
+        "month": 9,
+        "value": 5002756
+      },
+      {
+        "month": 10,
+        "value": 5910791
+      },
+      {
+        "month": 11,
+        "value": 6190625
+      },
+      {
+        "month": 12,
+        "value": 6282000
+      }
+    ],
+    "createdAt": "2024-11-19T12:31:22.200Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-43",
+    "companyName": "Gramophone",
+    "industry": "Real Estate",
+    "stage": "Series B",
+    "city": "Chennai",
+    "riskLevel": "High",
+    "roi": 32.5,
+    "investmentAsk": 46200000,
+    "raisedPct": 26,
+    "minTicket": 200000,
+    "employeeCount": 332,
+    "foundedYear": 2019,
+    "description": "Growth-stage Real Estate business headquartered in Chennai, accelerating revenue expansion and entering new geographies.",
+    "financials": {
+      "revenue": 8900000,
+      "ebitdaMargin": -6.2,
+      "burnRate": 2800000,
+      "valuation": 73200000
+    },
+    "riskFactors": [
+      "Regulatory changes",
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 5405400
+      },
+      {
+        "month": 2,
+        "value": 5700240
+      },
+      {
+        "month": 3,
+        "value": 5754840
+      },
+      {
+        "month": 4,
+        "value": 7130760
+      },
+      {
+        "month": 5,
+        "value": 7906080
+      },
+      {
+        "month": 6,
+        "value": 8080800
+      },
+      {
+        "month": 7,
+        "value": 8856120
+      },
+      {
+        "month": 8,
+        "value": 9150960
+      },
+      {
+        "month": 9,
+        "value": 9565920
+      },
+      {
+        "month": 10,
+        "value": 11061960
+      },
+      {
+        "month": 11,
+        "value": 11957400
+      },
+      {
+        "month": 12,
+        "value": 11411400
+      }
+    ],
+    "createdAt": "2024-12-19T12:31:22.200Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-44",
+    "companyName": "AgroStar",
+    "industry": "HealthTech",
+    "stage": "Growth",
+    "city": "Ahmedabad",
+    "riskLevel": "High",
+    "roi": 21.1,
+    "investmentAsk": 39500000,
+    "raisedPct": 32,
+    "minTicket": 300000,
+    "employeeCount": 33,
+    "foundedYear": 2017,
+    "description": "Profitable HealthTech operator in Ahmedabad with strong recurring revenue, raising growth capital to deepen market share.",
+    "financials": {
+      "revenue": 63000000,
+      "ebitdaMargin": -6.9,
+      "burnRate": 5000000,
+      "valuation": 219000000
+    },
+    "riskFactors": [
+      "Regulatory changes",
+      "Execution risk",
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 4803200
+      },
+      {
+        "month": 2,
+        "value": 5871855
+      },
+      {
+        "month": 3,
+        "value": 6434909
+      },
+      {
+        "month": 4,
+        "value": 7756364
+      },
+      {
+        "month": 5,
+        "value": 8066618
+      },
+      {
+        "month": 6,
+        "value": 8756073
+      },
+      {
+        "month": 7,
+        "value": 9066327
+      },
+      {
+        "month": 8,
+        "value": 10008582
+      },
+      {
+        "month": 9,
+        "value": 10571636
+      },
+      {
+        "month": 10,
+        "value": 10755491
+      },
+      {
+        "month": 11,
+        "value": 12076945
+      },
+      {
+        "month": 12,
+        "value": 13145600
+      }
+    ],
+    "createdAt": "2026-02-19T12:31:22.200Z",
+    "status": "Closing Soon"
+  },
+  {
+    "id": "deal-45",
+    "companyName": "BigHaat",
+    "industry": "Logistics",
+    "stage": "Growth",
+    "city": "Pune",
+    "riskLevel": "Medium",
+    "roi": 14.3,
+    "investmentAsk": 14800000,
+    "raisedPct": 83,
+    "minTicket": 600000,
+    "employeeCount": 164,
+    "foundedYear": 2016,
+    "description": "Profitable Logistics operator in Pune with strong recurring revenue, raising growth capital to deepen market share.",
+    "financials": {
+      "revenue": 43000000,
+      "ebitdaMargin": -5.6,
+      "burnRate": 900000,
+      "valuation": 96600000
+    },
+    "riskFactors": [
+      "Market competition",
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 5159280
+      },
+      {
+        "month": 2,
+        "value": 5829316
+      },
+      {
+        "month": 3,
+        "value": 6499353
+      },
+      {
+        "month": 4,
+        "value": 6555189
+      },
+      {
+        "month": 5,
+        "value": 8085105
+      },
+      {
+        "month": 6,
+        "value": 8263782
+      },
+      {
+        "month": 7,
+        "value": 9302338
+      },
+      {
+        "month": 8,
+        "value": 9972375
+      },
+      {
+        "month": 9,
+        "value": 9905371
+      },
+      {
+        "month": 10,
+        "value": 11435287
+      },
+      {
+        "month": 11,
+        "value": 11736804
+      },
+      {
+        "month": 12,
+        "value": 11669800
+      }
+    ],
+    "createdAt": "2026-02-19T12:31:22.200Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-46",
+    "companyName": "Aye Finance",
+    "industry": "EdTech",
+    "stage": "Growth",
+    "city": "Hyderabad",
+    "riskLevel": "Low",
+    "roi": 12.8,
+    "investmentAsk": 33500000,
+    "raisedPct": 75,
+    "minTicket": 800000,
+    "employeeCount": 273,
+    "foundedYear": 2013,
+    "description": "Profitable EdTech operator in Hyderabad with strong recurring revenue, raising growth capital to deepen market share.",
+    "financials": {
+      "revenue": 70600000,
+      "ebitdaMargin": 30.7,
+      "burnRate": 400000,
+      "valuation": 200800000
+    },
+    "riskFactors": [
+      "Market competition",
+      "Execution risk"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 10301250
+      },
+      {
+        "month": 2,
+        "value": 12174205
+      },
+      {
+        "month": 3,
+        "value": 11785909
+      },
+      {
+        "month": 4,
+        "value": 14915114
+      },
+      {
+        "month": 5,
+        "value": 14275568
+      },
+      {
+        "month": 6,
+        "value": 16651023
+      },
+      {
+        "month": 7,
+        "value": 18021477
+      },
+      {
+        "month": 8,
+        "value": 19894432
+      },
+      {
+        "month": 9,
+        "value": 20511136
+      },
+      {
+        "month": 10,
+        "value": 21379091
+      },
+      {
+        "month": 11,
+        "value": 23754545
+      },
+      {
+        "month": 12,
+        "value": 24873750
+      }
+    ],
+    "createdAt": "2026-05-19T12:31:22.200Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-47",
+    "companyName": "Lendingkart",
+    "industry": "SaaS",
+    "stage": "Growth",
+    "city": "Pune",
+    "riskLevel": "Medium",
+    "roi": 24.8,
+    "investmentAsk": 14500000,
+    "raisedPct": 34,
+    "minTicket": 100000,
+    "employeeCount": 289,
+    "foundedYear": 2013,
+    "description": "Profitable SaaS operator in Pune with strong recurring revenue, raising growth capital to deepen market share.",
+    "financials": {
+      "revenue": 65700000,
+      "ebitdaMargin": 19.4,
+      "burnRate": 4200000,
+      "valuation": 230700000
+    },
+    "riskFactors": [
+      "Execution risk"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 1972000
+      },
+      {
+        "month": 2,
+        "value": 2093009
+      },
+      {
+        "month": 3,
+        "value": 2608418
+      },
+      {
+        "month": 4,
+        "value": 2680127
+      },
+      {
+        "month": 5,
+        "value": 3146236
+      },
+      {
+        "month": 6,
+        "value": 3365845
+      },
+      {
+        "month": 7,
+        "value": 3782655
+      },
+      {
+        "month": 8,
+        "value": 3805064
+      },
+      {
+        "month": 9,
+        "value": 3975373
+      },
+      {
+        "month": 10,
+        "value": 4342882
+      },
+      {
+        "month": 11,
+        "value": 4562491
+      },
+      {
+        "month": 12,
+        "value": 5028600
+      }
+    ],
+    "createdAt": "2025-01-19T12:31:22.200Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-48",
+    "companyName": "Indifi Capital",
+    "industry": "AI/ML",
+    "stage": "Seed",
+    "city": "Bengaluru",
+    "riskLevel": "Low",
+    "roi": 14,
+    "investmentAsk": 33800000,
+    "raisedPct": 47,
+    "minTicket": 300000,
+    "employeeCount": 483,
+    "foundedYear": 2014,
+    "description": "Early-stage AI/ML startup based in Bengaluru, building core product with initial traction and a focused founding team.",
+    "financials": {
+      "revenue": 1800000,
+      "ebitdaMargin": 34.6,
+      "burnRate": 4500000,
+      "valuation": 439100000
+    },
+    "riskFactors": [
+      "Market competition",
+      "Execution risk",
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 5718960
+      },
+      {
+        "month": 2,
+        "value": 7062049
+      },
+      {
+        "month": 3,
+        "value": 7769698
+      },
+      {
+        "month": 4,
+        "value": 9589367
+      },
+      {
+        "month": 5,
+        "value": 10614736
+      },
+      {
+        "month": 6,
+        "value": 10369225
+      },
+      {
+        "month": 7,
+        "value": 12030035
+      },
+      {
+        "month": 8,
+        "value": 11625664
+      },
+      {
+        "month": 9,
+        "value": 13921913
+      },
+      {
+        "month": 10,
+        "value": 14470702
+      },
+      {
+        "month": 11,
+        "value": 15178351
+      },
+      {
+        "month": 12,
+        "value": 15091700
+      }
+    ],
+    "createdAt": "2025-08-19T12:31:22.200Z",
+    "status": "Closing Soon"
+  },
+  {
+    "id": "deal-49",
+    "companyName": "Kinara Capital",
+    "industry": "AgriTech",
+    "stage": "Seed",
+    "city": "Pune",
+    "riskLevel": "High",
+    "roi": 21.7,
+    "investmentAsk": 28200000,
+    "raisedPct": 60,
+    "minTicket": 300000,
+    "employeeCount": 121,
+    "foundedYear": 2022,
+    "description": "Early-stage AgriTech startup based in Pune, building core product with initial traction and a focused founding team.",
+    "financials": {
+      "revenue": 53400000,
+      "ebitdaMargin": 21.2,
+      "burnRate": 2900000,
+      "valuation": 424900000
+    },
+    "riskFactors": [
+      "Market competition",
+      "Execution risk",
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 6768000
+      },
+      {
+        "month": 2,
+        "value": 7352509
+      },
+      {
+        "month": 3,
+        "value": 8444618
+      },
+      {
+        "month": 4,
+        "value": 9029127
+      },
+      {
+        "month": 5,
+        "value": 10798036
+      },
+      {
+        "month": 6,
+        "value": 11890145
+      },
+      {
+        "month": 7,
+        "value": 12643855
+      },
+      {
+        "month": 8,
+        "value": 13566764
+      },
+      {
+        "month": 9,
+        "value": 14151273
+      },
+      {
+        "month": 10,
+        "value": 15243382
+      },
+      {
+        "month": 11,
+        "value": 16166291
+      },
+      {
+        "month": 12,
+        "value": 17089200
+      }
+    ],
+    "createdAt": "2026-01-19T12:31:22.200Z",
+    "status": "Closed"
+  },
+  {
+    "id": "deal-50",
+    "companyName": "NeoGrowth",
+    "industry": "AgriTech",
+    "stage": "Series C",
+    "city": "Bengaluru",
+    "riskLevel": "Medium",
+    "roi": 18,
+    "investmentAsk": 25100000,
+    "raisedPct": 70,
+    "minTicket": 200000,
+    "employeeCount": 130,
+    "foundedYear": 2015,
+    "description": "Late-stage AgriTech leader in Bengaluru, optimising unit economics and preparing for a potential public market event.",
+    "financials": {
+      "revenue": 28800000,
+      "ebitdaMargin": 6.2,
+      "burnRate": 3100000,
+      "valuation": 69200000
+    },
+    "riskFactors": [
+      "Market competition"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 6676600
+      },
+      {
+        "month": 2,
+        "value": 8337764
+      },
+      {
+        "month": 3,
+        "value": 8769027
+      },
+      {
+        "month": 4,
+        "value": 9727391
+      },
+      {
+        "month": 5,
+        "value": 10158655
+      },
+      {
+        "month": 6,
+        "value": 11117018
+      },
+      {
+        "month": 7,
+        "value": 12251082
+      },
+      {
+        "month": 8,
+        "value": 13560845
+      },
+      {
+        "month": 9,
+        "value": 13992109
+      },
+      {
+        "month": 10,
+        "value": 16531773
+      },
+      {
+        "month": 11,
+        "value": 16260236
+      },
+      {
+        "month": 12,
+        "value": 17042900
+      }
+    ],
+    "createdAt": "2025-08-19T12:31:22.200Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-51",
+    "companyName": "Cashfree",
+    "industry": "EdTech",
+    "stage": "Series B",
+    "city": "Jaipur",
+    "riskLevel": "Medium",
+    "roi": 22.6,
+    "investmentAsk": 12000000,
+    "raisedPct": 30,
+    "minTicket": 100000,
+    "employeeCount": 324,
+    "foundedYear": 2016,
+    "description": "Growth-stage EdTech business headquartered in Jaipur, accelerating revenue expansion and entering new geographies.",
+    "financials": {
+      "revenue": 72400000,
+      "ebitdaMargin": 30.7,
+      "burnRate": 1500000,
+      "valuation": 489600000
+    },
+    "riskFactors": [],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 1368000
+      },
+      {
+        "month": 2,
+        "value": 1780364
+      },
+      {
+        "month": 3,
+        "value": 1796727
+      },
+      {
+        "month": 4,
+        "value": 1921091
+      },
+      {
+        "month": 5,
+        "value": 2117455
+      },
+      {
+        "month": 6,
+        "value": 2313818
+      },
+      {
+        "month": 7,
+        "value": 2726182
+      },
+      {
+        "month": 8,
+        "value": 2742545
+      },
+      {
+        "month": 9,
+        "value": 3190909
+      },
+      {
+        "month": 10,
+        "value": 3099273
+      },
+      {
+        "month": 11,
+        "value": 3367636
+      },
+      {
+        "month": 12,
+        "value": 3708000
+      }
+    ],
+    "createdAt": "2025-12-19T12:31:22.200Z",
+    "status": "Closed"
+  },
+  {
+    "id": "deal-52",
+    "companyName": "PayU India",
+    "industry": "E-Commerce",
+    "stage": "Series C",
+    "city": "Pune",
+    "riskLevel": "Low",
+    "roi": 13.5,
+    "investmentAsk": 23000000,
+    "raisedPct": 28,
+    "minTicket": 200000,
+    "employeeCount": 465,
+    "foundedYear": 2021,
+    "description": "Late-stage E-Commerce leader in Pune, optimising unit economics and preparing for a potential public market event.",
+    "financials": {
+      "revenue": 21800000,
+      "ebitdaMargin": 24.8,
+      "burnRate": 400000,
+      "valuation": 324500000
+    },
+    "riskFactors": [
+      "Market competition",
+      "Regulatory changes",
+      "Execution risk"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 2640400
+      },
+      {
+        "month": 2,
+        "value": 2734073
+      },
+      {
+        "month": 3,
+        "value": 3471745
+      },
+      {
+        "month": 4,
+        "value": 3887418
+      },
+      {
+        "month": 5,
+        "value": 3981091
+      },
+      {
+        "month": 6,
+        "value": 4396764
+      },
+      {
+        "month": 7,
+        "value": 4619236
+      },
+      {
+        "month": 8,
+        "value": 4841709
+      },
+      {
+        "month": 9,
+        "value": 5192982
+      },
+      {
+        "month": 10,
+        "value": 5737455
+      },
+      {
+        "month": 11,
+        "value": 5831127
+      },
+      {
+        "month": 12,
+        "value": 6504400
+      }
+    ],
+    "createdAt": "2024-12-19T12:31:22.200Z",
+    "status": "Closing Soon"
+  },
+  {
+    "id": "deal-53",
+    "companyName": "BharatPe",
+    "industry": "AgriTech",
+    "stage": "Series C",
+    "city": "Hyderabad",
+    "riskLevel": "Medium",
+    "roi": 14.1,
+    "investmentAsk": 13000000,
+    "raisedPct": 46,
+    "minTicket": 300000,
+    "employeeCount": 440,
+    "foundedYear": 2014,
+    "description": "Late-stage AgriTech leader in Hyderabad, optimising unit economics and preparing for a potential public market event.",
+    "financials": {
+      "revenue": 44300000,
+      "ebitdaMargin": 4.3,
+      "burnRate": 1700000,
+      "valuation": 243100000
+    },
+    "riskFactors": [
+      "Market competition",
+      "Regulatory changes",
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 2691000
+      },
+      {
+        "month": 2,
+        "value": 2419182
+      },
+      {
+        "month": 3,
+        "value": 3104164
+      },
+      {
+        "month": 4,
+        "value": 3131345
+      },
+      {
+        "month": 5,
+        "value": 3457527
+      },
+      {
+        "month": 6,
+        "value": 4082709
+      },
+      {
+        "month": 7,
+        "value": 4109891
+      },
+      {
+        "month": 8,
+        "value": 4735073
+      },
+      {
+        "month": 9,
+        "value": 4702455
+      },
+      {
+        "month": 10,
+        "value": 5447236
+      },
+      {
+        "month": 11,
+        "value": 5653818
+      },
+      {
+        "month": 12,
+        "value": 5980000
+      }
+    ],
+    "createdAt": "2025-02-19T12:31:22.200Z",
+    "status": "Closing Soon"
+  },
+  {
+    "id": "deal-54",
+    "companyName": "PhonePe Biz",
+    "industry": "FinTech",
+    "stage": "Growth",
+    "city": "Hyderabad",
+    "riskLevel": "Low",
+    "roi": 8.2,
+    "investmentAsk": 8100000,
+    "raisedPct": 89,
+    "minTicket": 700000,
+    "employeeCount": 496,
+    "foundedYear": 2019,
+    "description": "Profitable FinTech operator in Hyderabad with strong recurring revenue, raising growth capital to deepen market share.",
+    "financials": {
+      "revenue": 59800000,
+      "ebitdaMargin": -7,
+      "burnRate": 5500000,
+      "valuation": 150900000
+    },
+    "riskFactors": [
+      "Regulatory changes",
+      "Execution risk"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 3171960
+      },
+      {
+        "month": 2,
+        "value": 3204728
+      },
+      {
+        "month": 3,
+        "value": 3453766
+      },
+      {
+        "month": 4,
+        "value": 4279525
+      },
+      {
+        "month": 5,
+        "value": 4096023
+      },
+      {
+        "month": 6,
+        "value": 4777601
+      },
+      {
+        "month": 7,
+        "value": 5098729
+      },
+      {
+        "month": 8,
+        "value": 5852397
+      },
+      {
+        "month": 9,
+        "value": 6029345
+      },
+      {
+        "month": 10,
+        "value": 6062114
+      },
+      {
+        "month": 11,
+        "value": 6887872
+      },
+      {
+        "month": 12,
+        "value": 7209000
+      }
+    ],
+    "createdAt": "2025-07-19T12:31:22.200Z",
+    "status": "Closed"
+  },
+  {
+    "id": "deal-55",
+    "companyName": "Paytm Merchant",
+    "industry": "D2C Consumer",
+    "stage": "Growth",
+    "city": "Delhi NCR",
+    "riskLevel": "Medium",
+    "roi": 23.3,
+    "investmentAsk": 26400000,
+    "raisedPct": 67,
+    "minTicket": 1000000,
+    "employeeCount": 23,
+    "foundedYear": 2019,
+    "description": "Profitable D2C Consumer operator in Delhi NCR with strong recurring revenue, raising growth capital to deepen market share.",
+    "financials": {
+      "revenue": 3700000,
+      "ebitdaMargin": 29.8,
+      "burnRate": 3400000,
+      "valuation": 256400000
+    },
+    "riskFactors": [
+      "Regulatory changes",
+      "Execution risk",
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 6544560
+      },
+      {
+        "month": 2,
+        "value": 8040000
+      },
+      {
+        "month": 3,
+        "value": 8651040
+      },
+      {
+        "month": 4,
+        "value": 9262080
+      },
+      {
+        "month": 5,
+        "value": 11288160
+      },
+      {
+        "month": 6,
+        "value": 12783600
+      },
+      {
+        "month": 7,
+        "value": 11979600
+      },
+      {
+        "month": 8,
+        "value": 13298160
+      },
+      {
+        "month": 9,
+        "value": 15324240
+      },
+      {
+        "month": 10,
+        "value": 15050880
+      },
+      {
+        "month": 11,
+        "value": 17430720
+      },
+      {
+        "month": 12,
+        "value": 18218640
+      }
+    ],
+    "createdAt": "2025-05-19T12:31:22.200Z",
+    "status": "Closing Soon"
+  },
+  {
+    "id": "deal-56",
+    "companyName": "Infra.Market",
+    "industry": "Logistics",
+    "stage": "Series B",
+    "city": "Bengaluru",
+    "riskLevel": "Medium",
+    "roi": 18.8,
+    "investmentAsk": 4500000,
+    "raisedPct": 54,
+    "minTicket": 500000,
+    "employeeCount": 100,
+    "foundedYear": 2012,
+    "description": "Growth-stage Logistics business headquartered in Bengaluru, accelerating revenue expansion and entering new geographies.",
+    "financials": {
+      "revenue": 54700000,
+      "ebitdaMargin": 20.9,
+      "burnRate": 5400000,
+      "valuation": 239000000
+    },
+    "riskFactors": [
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 972000
+      },
+      {
+        "month": 2,
+        "value": 1226045
+      },
+      {
+        "month": 3,
+        "value": 1309991
+      },
+      {
+        "month": 4,
+        "value": 1369636
+      },
+      {
+        "month": 5,
+        "value": 1599382
+      },
+      {
+        "month": 6,
+        "value": 1683327
+      },
+      {
+        "month": 7,
+        "value": 1840173
+      },
+      {
+        "month": 8,
+        "value": 1802618
+      },
+      {
+        "month": 9,
+        "value": 1983764
+      },
+      {
+        "month": 10,
+        "value": 2213509
+      },
+      {
+        "month": 11,
+        "value": 2297455
+      },
+      {
+        "month": 12,
+        "value": 2478600
+      }
+    ],
+    "createdAt": "2025-03-19T12:31:22.200Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-57",
+    "companyName": "Zetwerk Mfg",
+    "industry": "FinTech",
+    "stage": "Seed",
+    "city": "Hyderabad",
+    "riskLevel": "High",
+    "roi": 35.3,
+    "investmentAsk": 19100000,
+    "raisedPct": 53,
+    "minTicket": 500000,
+    "employeeCount": 462,
+    "foundedYear": 2020,
+    "description": "Early-stage FinTech startup based in Hyderabad, building core product with initial traction and a focused founding team.",
+    "financials": {
+      "revenue": 18800000,
+      "ebitdaMargin": -8,
+      "burnRate": 3000000,
+      "valuation": 70000000
+    },
+    "riskFactors": [
+      "Market competition",
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 3644280
+      },
+      {
+        "month": 2,
+        "value": 4702594
+      },
+      {
+        "month": 3,
+        "value": 4748607
+      },
+      {
+        "month": 4,
+        "value": 5402001
+      },
+      {
+        "month": 5,
+        "value": 5751705
+      },
+      {
+        "month": 6,
+        "value": 6405098
+      },
+      {
+        "month": 7,
+        "value": 7058492
+      },
+      {
+        "month": 8,
+        "value": 7610655
+      },
+      {
+        "month": 9,
+        "value": 8668969
+      },
+      {
+        "month": 10,
+        "value": 8512523
+      },
+      {
+        "month": 11,
+        "value": 9975756
+      },
+      {
+        "month": 12,
+        "value": 10021770
+      }
+    ],
+    "createdAt": "2026-04-19T12:31:22.200Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-58",
+    "companyName": "Stanza Living",
+    "industry": "Real Estate",
+    "stage": "Series B",
+    "city": "Chennai",
+    "riskLevel": "High",
+    "roi": 28,
+    "investmentAsk": 27300000,
+    "raisedPct": 14,
+    "minTicket": 300000,
+    "employeeCount": 158,
+    "foundedYear": 2021,
+    "description": "Growth-stage Real Estate business headquartered in Chennai, accelerating revenue expansion and entering new geographies.",
+    "financials": {
+      "revenue": 36600000,
+      "ebitdaMargin": 23.7,
+      "burnRate": 4700000,
+      "valuation": 445400000
+    },
+    "riskFactors": [
+      "Regulatory changes",
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 1337700
+      },
+      {
+        "month": 2,
+        "value": 1813713
+      },
+      {
+        "month": 3,
+        "value": 2060405
+      },
+      {
+        "month": 4,
+        "value": 2192438
+      },
+      {
+        "month": 5,
+        "value": 2515571
+      },
+      {
+        "month": 6,
+        "value": 2609384
+      },
+      {
+        "month": 7,
+        "value": 2664976
+      },
+      {
+        "month": 8,
+        "value": 3102769
+      },
+      {
+        "month": 9,
+        "value": 3234802
+      },
+      {
+        "month": 10,
+        "value": 3252175
+      },
+      {
+        "month": 11,
+        "value": 3498867
+      },
+      {
+        "month": 12,
+        "value": 3783780
+      }
+    ],
+    "createdAt": "2024-10-19T12:31:22.200Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-59",
+    "companyName": "NoBroker",
+    "industry": "AgriTech",
+    "stage": "Series C",
+    "city": "Jaipur",
+    "riskLevel": "High",
+    "roi": 28.9,
+    "investmentAsk": 30900000,
+    "raisedPct": 64,
+    "minTicket": 200000,
+    "employeeCount": 248,
+    "foundedYear": 2021,
+    "description": "Late-stage AgriTech leader in Jaipur, optimising unit economics and preparing for a potential public market event.",
+    "financials": {
+      "revenue": 23500000,
+      "ebitdaMargin": 27.2,
+      "burnRate": 1900000,
+      "valuation": 306600000
+    },
+    "riskFactors": [
+      "Regulatory changes",
+      "Execution risk",
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 8305920
+      },
+      {
+        "month": 2,
+        "value": 8000291
+      },
+      {
+        "month": 3,
+        "value": 10858822
+      },
+      {
+        "month": 4,
+        "value": 11937513
+      },
+      {
+        "month": 5,
+        "value": 12422924
+      },
+      {
+        "month": 6,
+        "value": 13897135
+      },
+      {
+        "month": 7,
+        "value": 14184785
+      },
+      {
+        "month": 8,
+        "value": 15658996
+      },
+      {
+        "month": 9,
+        "value": 16539927
+      },
+      {
+        "month": 10,
+        "value": 17025338
+      },
+      {
+        "month": 11,
+        "value": 19488349
+      },
+      {
+        "month": 12,
+        "value": 19578240
+      }
+    ],
+    "createdAt": "2024-09-19T12:31:22.200Z",
+    "status": "Closing Soon"
+  },
+  {
+    "id": "deal-60",
+    "companyName": "Square Yards",
+    "industry": "AI/ML",
+    "stage": "Growth",
+    "city": "Hyderabad",
+    "riskLevel": "Medium",
+    "roi": 16.4,
+    "investmentAsk": 32800000,
+    "raisedPct": 72,
+    "minTicket": 400000,
+    "employeeCount": 290,
+    "foundedYear": 2023,
+    "description": "Profitable AI/ML operator in Hyderabad with strong recurring revenue, raising growth capital to deepen market share.",
+    "financials": {
+      "revenue": 69200000,
+      "ebitdaMargin": 33.7,
+      "burnRate": 5400000,
+      "valuation": 338000000
+    },
+    "riskFactors": [
+      "Regulatory changes",
+      "Execution risk"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 8501760
+      },
+      {
+        "month": 2,
+        "value": 10262225
+      },
+      {
+        "month": 3,
+        "value": 12495011
+      },
+      {
+        "month": 4,
+        "value": 13783156
+      },
+      {
+        "month": 5,
+        "value": 14362822
+      },
+      {
+        "month": 6,
+        "value": 16359447
+      },
+      {
+        "month": 7,
+        "value": 17883753
+      },
+      {
+        "month": 8,
+        "value": 17518778
+      },
+      {
+        "month": 9,
+        "value": 19515404
+      },
+      {
+        "month": 10,
+        "value": 22220509
+      },
+      {
+        "month": 11,
+        "value": 21855535
+      },
+      {
+        "month": 12,
+        "value": 22671360
+      }
+    ],
+    "createdAt": "2024-10-19T12:31:22.200Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-61",
+    "companyName": "Mamaearth",
+    "industry": "Real Estate",
+    "stage": "Series B",
+    "city": "Bengaluru",
+    "riskLevel": "Medium",
+    "roi": 19.8,
+    "investmentAsk": 13700000,
+    "raisedPct": 73,
+    "minTicket": 1000000,
+    "employeeCount": 217,
+    "foundedYear": 2023,
+    "description": "Growth-stage Real Estate business headquartered in Bengaluru, accelerating revenue expansion and entering new geographies.",
+    "financials": {
+      "revenue": 32400000,
+      "ebitdaMargin": -3.1,
+      "burnRate": 600000,
+      "valuation": 209800000
+    },
+    "riskFactors": [
+      "Market competition",
+      "Execution risk",
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 3600360
+      },
+      {
+        "month": 2,
+        "value": 4745929
+      },
+      {
+        "month": 3,
+        "value": 5191428
+      },
+      {
+        "month": 4,
+        "value": 5536917
+      },
+      {
+        "month": 5,
+        "value": 5682386
+      },
+      {
+        "month": 6,
+        "value": 7027975
+      },
+      {
+        "month": 7,
+        "value": 7473475
+      },
+      {
+        "month": 8,
+        "value": 8018984
+      },
+      {
+        "month": 9,
+        "value": 8564493
+      },
+      {
+        "month": 10,
+        "value": 8709962
+      },
+      {
+        "month": 11,
+        "value": 9255471
+      },
+      {
+        "month": 12,
+        "value": 9800980
+      }
+    ],
+    "createdAt": "2026-06-19T12:31:22.200Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-62",
+    "companyName": "Wow Skin",
+    "industry": "HealthTech",
+    "stage": "Seed",
+    "city": "Hyderabad",
+    "riskLevel": "Low",
+    "roi": 10.3,
+    "investmentAsk": 42600000,
+    "raisedPct": 77,
+    "minTicket": 1000000,
+    "employeeCount": 32,
+    "foundedYear": 2016,
+    "description": "Early-stage HealthTech startup based in Hyderabad, building core product with initial traction and a focused founding team.",
+    "financials": {
+      "revenue": 55500000,
+      "ebitdaMargin": 9,
+      "burnRate": 1900000,
+      "valuation": 336400000
+    },
+    "riskFactors": [
+      "Market competition",
+      "Execution risk"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 12464760
+      },
+      {
+        "month": 2,
+        "value": 15238020
+      },
+      {
+        "month": 3,
+        "value": 17355240
+      },
+      {
+        "month": 4,
+        "value": 18816420
+      },
+      {
+        "month": 5,
+        "value": 21261660
+      },
+      {
+        "month": 6,
+        "value": 21738780
+      },
+      {
+        "month": 7,
+        "value": 24512040
+      },
+      {
+        "month": 8,
+        "value": 24989160
+      },
+      {
+        "month": 9,
+        "value": 29074500
+      },
+      {
+        "month": 10,
+        "value": 29879640
+      },
+      {
+        "month": 11,
+        "value": 32324880
+      },
+      {
+        "month": 12,
+        "value": 33130020
+      }
+    ],
+    "createdAt": "2025-06-19T12:31:22.200Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-63",
+    "companyName": "Plum Goodness",
+    "industry": "EdTech",
+    "stage": "Series A",
+    "city": "Mumbai",
+    "riskLevel": "High",
+    "roi": 32.6,
+    "investmentAsk": 37800000,
+    "raisedPct": 71,
+    "minTicket": 900000,
+    "employeeCount": 272,
+    "foundedYear": 2021,
+    "description": "EdTech company in Mumbai with proven product-market fit, scaling its go-to-market motion and expanding the team.",
+    "financials": {
+      "revenue": 68800000,
+      "ebitdaMargin": 19.9,
+      "burnRate": 2700000,
+      "valuation": 214500000
+    },
+    "riskFactors": [
+      "Execution risk"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 11540340
+      },
+      {
+        "month": 2,
+        "value": 13004231
+      },
+      {
+        "month": 3,
+        "value": 13931362
+      },
+      {
+        "month": 4,
+        "value": 16200393
+      },
+      {
+        "month": 5,
+        "value": 15517244
+      },
+      {
+        "month": 6,
+        "value": 16981135
+      },
+      {
+        "month": 7,
+        "value": 18981785
+      },
+      {
+        "month": 8,
+        "value": 21250816
+      },
+      {
+        "month": 9,
+        "value": 21641187
+      },
+      {
+        "month": 10,
+        "value": 23910218
+      },
+      {
+        "month": 11,
+        "value": 24300589
+      },
+      {
+        "month": 12,
+        "value": 28179900
+      }
+    ],
+    "createdAt": "2026-06-19T12:31:22.200Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-64",
+    "companyName": "mCaffeine",
+    "industry": "HealthTech",
+    "stage": "Growth",
+    "city": "Hyderabad",
+    "riskLevel": "Low",
+    "roi": 9.9,
+    "investmentAsk": 15400000,
+    "raisedPct": 27,
+    "minTicket": 900000,
+    "employeeCount": 35,
+    "foundedYear": 2020,
+    "description": "Profitable HealthTech operator in Hyderabad with strong recurring revenue, raising growth capital to deepen market share.",
+    "financials": {
+      "revenue": 57500000,
+      "ebitdaMargin": -0.5,
+      "burnRate": 4200000,
+      "valuation": 445800000
+    },
+    "riskFactors": [
+      "Regulatory changes"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 1787940
+      },
+      {
+        "month": 2,
+        "value": 1765260
+      },
+      {
+        "month": 3,
+        "value": 2075220
+      },
+      {
+        "month": 4,
+        "value": 2260440
+      },
+      {
+        "month": 5,
+        "value": 2487240
+      },
+      {
+        "month": 6,
+        "value": 3005100
+      },
+      {
+        "month": 7,
+        "value": 2857680
+      },
+      {
+        "month": 8,
+        "value": 3375540
+      },
+      {
+        "month": 9,
+        "value": 3352860
+      },
+      {
+        "month": 10,
+        "value": 3704400
+      },
+      {
+        "month": 11,
+        "value": 3848040
+      },
+      {
+        "month": 12,
+        "value": 4074840
+      }
+    ],
+    "createdAt": "2025-11-19T12:31:22.200Z",
+    "status": "Closing Soon"
+  },
+  {
+    "id": "deal-65",
+    "companyName": "Minimalist",
+    "industry": "SaaS",
+    "stage": "Series C",
+    "city": "Bengaluru",
+    "riskLevel": "Low",
+    "roi": 10.5,
+    "investmentAsk": 43200000,
+    "raisedPct": 82,
+    "minTicket": 300000,
+    "employeeCount": 403,
+    "foundedYear": 2019,
+    "description": "Late-stage SaaS leader in Bengaluru, optimising unit economics and preparing for a potential public market event.",
+    "financials": {
+      "revenue": 31400000,
+      "ebitdaMargin": 11.5,
+      "burnRate": 600000,
+      "valuation": 28100000
+    },
+    "riskFactors": [
+      "Market competition",
+      "Execution risk"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 14523840
+      },
+      {
+        "month": 2,
+        "value": 17873018
+      },
+      {
+        "month": 3,
+        "value": 17679796
+      },
+      {
+        "month": 4,
+        "value": 19966255
+      },
+      {
+        "month": 5,
+        "value": 21898473
+      },
+      {
+        "month": 6,
+        "value": 24184931
+      },
+      {
+        "month": 7,
+        "value": 26825629
+      },
+      {
+        "month": 8,
+        "value": 28757847
+      },
+      {
+        "month": 9,
+        "value": 30690065
+      },
+      {
+        "month": 10,
+        "value": 30142604
+      },
+      {
+        "month": 11,
+        "value": 31720582
+      },
+      {
+        "month": 12,
+        "value": 36132480
+      }
+    ],
+    "createdAt": "2026-03-19T12:31:22.200Z",
+    "status": "Closing Soon"
+  },
+  {
+    "id": "deal-66",
+    "companyName": "Lenskart Pro",
+    "industry": "CleanEnergy",
+    "stage": "Growth",
+    "city": "Bengaluru",
+    "riskLevel": "Medium",
+    "roi": 15.1,
+    "investmentAsk": 25900000,
+    "raisedPct": 32,
+    "minTicket": 300000,
+    "employeeCount": 156,
+    "foundedYear": 2022,
+    "description": "Profitable CleanEnergy operator in Bengaluru with strong recurring revenue, raising growth capital to deepen market share.",
+    "financials": {
+      "revenue": 56500000,
+      "ebitdaMargin": 10.2,
+      "burnRate": 3200000,
+      "valuation": 89100000
+    },
+    "riskFactors": [
+      "Market competition",
+      "Regulatory changes",
+      "Execution risk",
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 3398080
+      },
+      {
+        "month": 2,
+        "value": 3435753
+      },
+      {
+        "month": 3,
+        "value": 4385105
+      },
+      {
+        "month": 4,
+        "value": 4505658
+      },
+      {
+        "month": 5,
+        "value": 5040611
+      },
+      {
+        "month": 6,
+        "value": 5824204
+      },
+      {
+        "month": 7,
+        "value": 5613236
+      },
+      {
+        "month": 8,
+        "value": 6396829
+      },
+      {
+        "month": 9,
+        "value": 7014662
+      },
+      {
+        "month": 10,
+        "value": 7052335
+      },
+      {
+        "month": 11,
+        "value": 8167447
+      },
+      {
+        "month": 12,
+        "value": 8453760
+      }
+    ],
+    "createdAt": "2024-10-19T12:31:22.200Z",
+    "status": "Closed"
+  },
+  {
+    "id": "deal-67",
+    "companyName": "Wakefit",
+    "industry": "HealthTech",
+    "stage": "Growth",
+    "city": "Pune",
+    "riskLevel": "Low",
+    "roi": 12.2,
+    "investmentAsk": 26500000,
+    "raisedPct": 27,
+    "minTicket": 400000,
+    "employeeCount": 9,
+    "foundedYear": 2015,
+    "description": "Profitable HealthTech operator in Pune with strong recurring revenue, raising growth capital to deepen market share.",
+    "financials": {
+      "revenue": 29800000,
+      "ebitdaMargin": 23.2,
+      "burnRate": 500000,
+      "valuation": 455000000
+    },
+    "riskFactors": [
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 2862000
+      },
+      {
+        "month": 2,
+        "value": 3466923
+      },
+      {
+        "month": 3,
+        "value": 3714095
+      },
+      {
+        "month": 4,
+        "value": 4390568
+      },
+      {
+        "month": 5,
+        "value": 4136891
+      },
+      {
+        "month": 6,
+        "value": 5028014
+      },
+      {
+        "month": 7,
+        "value": 5275186
+      },
+      {
+        "month": 8,
+        "value": 5379259
+      },
+      {
+        "month": 9,
+        "value": 5912632
+      },
+      {
+        "month": 10,
+        "value": 6231355
+      },
+      {
+        "month": 11,
+        "value": 6621627
+      },
+      {
+        "month": 12,
+        "value": 7226550
+      }
+    ],
+    "createdAt": "2026-06-19T12:31:22.200Z",
+    "status": "Closing Soon"
+  },
+  {
+    "id": "deal-68",
+    "companyName": "Pepperfry",
+    "industry": "CleanEnergy",
+    "stage": "Series B",
+    "city": "Bengaluru",
+    "riskLevel": "High",
+    "roi": 27.5,
+    "investmentAsk": 28000000,
+    "raisedPct": 90,
+    "minTicket": 500000,
+    "employeeCount": 149,
+    "foundedYear": 2016,
+    "description": "Growth-stage CleanEnergy business headquartered in Bengaluru, accelerating revenue expansion and entering new geographies.",
+    "financials": {
+      "revenue": 51000000,
+      "ebitdaMargin": 17.5,
+      "burnRate": 5200000,
+      "valuation": 340400000
+    },
+    "riskFactors": [
+      "Market competition",
+      "Execution risk",
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 9576000
+      },
+      {
+        "month": 2,
+        "value": 12210545
+      },
+      {
+        "month": 3,
+        "value": 13081091
+      },
+      {
+        "month": 4,
+        "value": 15211636
+      },
+      {
+        "month": 5,
+        "value": 16586182
+      },
+      {
+        "month": 6,
+        "value": 17708727
+      },
+      {
+        "month": 7,
+        "value": 17571273
+      },
+      {
+        "month": 8,
+        "value": 18945818
+      },
+      {
+        "month": 9,
+        "value": 22084364
+      },
+      {
+        "month": 10,
+        "value": 22198909
+      },
+      {
+        "month": 11,
+        "value": 23573455
+      },
+      {
+        "month": 12,
+        "value": 24192000
+      }
+    ],
+    "createdAt": "2025-03-19T12:31:22.200Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-69",
+    "companyName": "Urban Ladder",
+    "industry": "Real Estate",
+    "stage": "Growth",
+    "city": "Bengaluru",
+    "riskLevel": "High",
+    "roi": 34.9,
+    "investmentAsk": 2400000,
+    "raisedPct": 32,
+    "minTicket": 700000,
+    "employeeCount": 403,
+    "foundedYear": 2022,
+    "description": "Profitable Real Estate operator in Bengaluru with strong recurring revenue, raising growth capital to deepen market share.",
+    "financials": {
+      "revenue": 5600000,
+      "ebitdaMargin": 2.4,
+      "burnRate": 1400000,
+      "valuation": 117000000
+    },
+    "riskFactors": [
+      "Market competition",
+      "Regulatory changes",
+      "Execution risk",
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 299520
+      },
+      {
+        "month": 2,
+        "value": 356771
+      },
+      {
+        "month": 3,
+        "value": 421702
+      },
+      {
+        "month": 4,
+        "value": 432873
+      },
+      {
+        "month": 5,
+        "value": 474764
+      },
+      {
+        "month": 6,
+        "value": 547375
+      },
+      {
+        "month": 7,
+        "value": 550865
+      },
+      {
+        "month": 8,
+        "value": 592756
+      },
+      {
+        "month": 9,
+        "value": 642327
+      },
+      {
+        "month": 10,
+        "value": 668858
+      },
+      {
+        "month": 11,
+        "value": 749149
+      },
+      {
+        "month": 12,
+        "value": 737280
+      }
+    ],
+    "createdAt": "2025-04-19T12:31:22.200Z",
+    "status": "Closing Soon"
+  },
+  {
+    "id": "deal-70",
+    "companyName": "Livspace",
+    "industry": "FinTech",
+    "stage": "Growth",
+    "city": "Jaipur",
+    "riskLevel": "Low",
+    "roi": 11,
+    "investmentAsk": 10900000,
+    "raisedPct": 89,
+    "minTicket": 800000,
+    "employeeCount": 5,
+    "foundedYear": 2022,
+    "description": "Profitable FinTech operator in Jaipur with strong recurring revenue, raising growth capital to deepen market share.",
+    "financials": {
+      "revenue": 74800000,
+      "ebitdaMargin": -5.1,
+      "burnRate": 2000000,
+      "valuation": 376500000
+    },
+    "riskFactors": [],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 3395350
+      },
+      {
+        "month": 2,
+        "value": 4409545
+      },
+      {
+        "month": 3,
+        "value": 4938691
+      },
+      {
+        "month": 4,
+        "value": 5176806
+      },
+      {
+        "month": 5,
+        "value": 5705952
+      },
+      {
+        "month": 6,
+        "value": 6235097
+      },
+      {
+        "month": 7,
+        "value": 7346303
+      },
+      {
+        "month": 8,
+        "value": 7487408
+      },
+      {
+        "month": 9,
+        "value": 8016554
+      },
+      {
+        "month": 10,
+        "value": 9127759
+      },
+      {
+        "month": 11,
+        "value": 8686805
+      },
+      {
+        "month": 12,
+        "value": 9409970
+      }
+    ],
+    "createdAt": "2025-03-19T12:31:22.200Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-71",
+    "companyName": "Dunzo Daily",
+    "industry": "AI/ML",
+    "stage": "Series A",
+    "city": "Jaipur",
+    "riskLevel": "Low",
+    "roi": 15,
+    "investmentAsk": 6400000,
+    "raisedPct": 40,
+    "minTicket": 900000,
+    "employeeCount": 127,
+    "foundedYear": 2012,
+    "description": "AI/ML company in Jaipur with proven product-market fit, scaling its go-to-market motion and expanding the team.",
+    "financials": {
+      "revenue": 23900000,
+      "ebitdaMargin": -1.2,
+      "burnRate": 700000,
+      "valuation": 25400000
+    },
+    "riskFactors": [
+      "Regulatory changes"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 1024000
+      },
+      {
+        "month": 2,
+        "value": 1163636
+      },
+      {
+        "month": 3,
+        "value": 1200873
+      },
+      {
+        "month": 4,
+        "value": 1494109
+      },
+      {
+        "month": 5,
+        "value": 1659345
+      },
+      {
+        "month": 6,
+        "value": 1619782
+      },
+      {
+        "month": 7,
+        "value": 1785018
+      },
+      {
+        "month": 8,
+        "value": 2027055
+      },
+      {
+        "month": 9,
+        "value": 2089891
+      },
+      {
+        "month": 10,
+        "value": 2357527
+      },
+      {
+        "month": 11,
+        "value": 2497164
+      },
+      {
+        "month": 12,
+        "value": 2483200
+      }
+    ],
+    "createdAt": "2024-09-19T12:31:22.200Z",
+    "status": "Closed"
+  },
+  {
+    "id": "deal-72",
+    "companyName": "Swiggy Instamart",
+    "industry": "Real Estate",
+    "stage": "Seed",
+    "city": "Hyderabad",
+    "riskLevel": "High",
+    "roi": 33.3,
+    "investmentAsk": 6600000,
+    "raisedPct": 69,
+    "minTicket": 200000,
+    "employeeCount": 18,
+    "foundedYear": 2022,
+    "description": "Early-stage Real Estate startup based in Hyderabad, building core product with initial traction and a focused founding team.",
+    "financials": {
+      "revenue": 1300000,
+      "ebitdaMargin": 35,
+      "burnRate": 4500000,
+      "valuation": 307700000
+    },
+    "riskFactors": [
+      "Market competition",
+      "Regulatory changes"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 2003760
+      },
+      {
+        "month": 2,
+        "value": 2115540
+      },
+      {
+        "month": 3,
+        "value": 2227320
+      },
+      {
+        "month": 4,
+        "value": 2612340
+      },
+      {
+        "month": 5,
+        "value": 2633040
+      },
+      {
+        "month": 6,
+        "value": 3109140
+      },
+      {
+        "month": 7,
+        "value": 3129840
+      },
+      {
+        "month": 8,
+        "value": 3469320
+      },
+      {
+        "month": 9,
+        "value": 3899880
+      },
+      {
+        "month": 10,
+        "value": 4011660
+      },
+      {
+        "month": 11,
+        "value": 4168980
+      },
+      {
+        "month": 12,
+        "value": 4736160
+      }
+    ],
+    "createdAt": "2025-05-19T12:31:22.200Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-73",
+    "companyName": "Zepto Express",
+    "industry": "Logistics",
+    "stage": "Seed",
+    "city": "Bengaluru",
+    "riskLevel": "High",
+    "roi": 43.6,
+    "investmentAsk": 48600000,
+    "raisedPct": 40,
+    "minTicket": 200000,
+    "employeeCount": 323,
+    "foundedYear": 2021,
+    "description": "Early-stage Logistics startup based in Bengaluru, building core product with initial traction and a focused founding team.",
+    "financials": {
+      "revenue": 57600000,
+      "ebitdaMargin": 14.5,
+      "burnRate": 4500000,
+      "valuation": 224300000
+    },
+    "riskFactors": [
+      "Market competition",
+      "Regulatory changes",
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 8164800
+      },
+      {
+        "month": 2,
+        "value": 8836364
+      },
+      {
+        "month": 3,
+        "value": 10285527
+      },
+      {
+        "month": 4,
+        "value": 10957091
+      },
+      {
+        "month": 5,
+        "value": 12600655
+      },
+      {
+        "month": 6,
+        "value": 14049818
+      },
+      {
+        "month": 7,
+        "value": 13360582
+      },
+      {
+        "month": 8,
+        "value": 14615345
+      },
+      {
+        "month": 9,
+        "value": 16453309
+      },
+      {
+        "month": 10,
+        "value": 18291273
+      },
+      {
+        "month": 11,
+        "value": 18185236
+      },
+      {
+        "month": 12,
+        "value": 18662400
+      }
+    ],
+    "createdAt": "2026-03-19T12:31:22.200Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-74",
+    "companyName": "Blinkit Now",
+    "industry": "CleanEnergy",
+    "stage": "Growth",
+    "city": "Hyderabad",
+    "riskLevel": "High",
+    "roi": 35.9,
+    "investmentAsk": 6100000,
+    "raisedPct": 89,
+    "minTicket": 800000,
+    "employeeCount": 304,
+    "foundedYear": 2017,
+    "description": "Profitable CleanEnergy operator in Hyderabad with strong recurring revenue, raising growth capital to deepen market share.",
+    "financials": {
+      "revenue": 20600000,
+      "ebitdaMargin": -8,
+      "burnRate": 4100000,
+      "valuation": 165900000
+    },
+    "riskFactors": [
+      "Market competition",
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 2280180
+      },
+      {
+        "month": 2,
+        "value": 2684887
+      },
+      {
+        "month": 3,
+        "value": 2763855
+      },
+      {
+        "month": 4,
+        "value": 3059982
+      },
+      {
+        "month": 5,
+        "value": 3518979
+      },
+      {
+        "month": 6,
+        "value": 3923686
+      },
+      {
+        "month": 7,
+        "value": 3839784
+      },
+      {
+        "month": 8,
+        "value": 4135911
+      },
+      {
+        "month": 9,
+        "value": 4649198
+      },
+      {
+        "month": 10,
+        "value": 4836745
+      },
+      {
+        "month": 11,
+        "value": 5078583
+      },
+      {
+        "month": 12,
+        "value": 5591870
+      }
+    ],
+    "createdAt": "2026-01-19T12:31:22.200Z",
+    "status": "Closed"
+  },
+  {
+    "id": "deal-75",
+    "companyName": "Milkbasket",
+    "industry": "Manufacturing",
+    "stage": "Series C",
+    "city": "Pune",
+    "riskLevel": "Low",
+    "roi": 10,
+    "investmentAsk": 41600000,
+    "raisedPct": 42,
+    "minTicket": 400000,
+    "employeeCount": 378,
+    "foundedYear": 2022,
+    "description": "Late-stage Manufacturing leader in Pune, optimising unit economics and preparing for a potential public market event.",
+    "financials": {
+      "revenue": 38800000,
+      "ebitdaMargin": 29.2,
+      "burnRate": 200000,
+      "valuation": 374000000
+    },
+    "riskFactors": [
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 6464640
+      },
+      {
+        "month": 2,
+        "value": 8815418
+      },
+      {
+        "month": 3,
+        "value": 9768436
+      },
+      {
+        "month": 4,
+        "value": 9673135
+      },
+      {
+        "month": 5,
+        "value": 10975593
+      },
+      {
+        "month": 6,
+        "value": 12452771
+      },
+      {
+        "month": 7,
+        "value": 12182749
+      },
+      {
+        "month": 8,
+        "value": 13659927
+      },
+      {
+        "month": 9,
+        "value": 14787665
+      },
+      {
+        "month": 10,
+        "value": 16090124
+      },
+      {
+        "month": 11,
+        "value": 15645382
+      },
+      {
+        "month": 12,
+        "value": 16773120
+      }
+    ],
+    "createdAt": "2025-04-19T12:31:22.200Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-76",
+    "companyName": "Acko General",
+    "industry": "Real Estate",
+    "stage": "Seed",
+    "city": "Mumbai",
+    "riskLevel": "Low",
+    "roi": 14.9,
+    "investmentAsk": 17200000,
+    "raisedPct": 16,
+    "minTicket": 600000,
+    "employeeCount": 374,
+    "foundedYear": 2019,
+    "description": "Early-stage Real Estate startup based in Mumbai, building core product with initial traction and a focused founding team.",
+    "financials": {
+      "revenue": 2900000,
+      "ebitdaMargin": 17.4,
+      "burnRate": 700000,
+      "valuation": 152800000
+    },
+    "riskFactors": [
+      "Execution risk",
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 1183360
+      },
+      {
+        "month": 2,
+        "value": 1195869
+      },
+      {
+        "month": 3,
+        "value": 1483578
+      },
+      {
+        "month": 4,
+        "value": 1468567
+      },
+      {
+        "month": 5,
+        "value": 1673716
+      },
+      {
+        "month": 6,
+        "value": 1961425
+      },
+      {
+        "month": 7,
+        "value": 2028975
+      },
+      {
+        "month": 8,
+        "value": 2261644
+      },
+      {
+        "month": 9,
+        "value": 2301673
+      },
+      {
+        "month": 10,
+        "value": 2451782
+      },
+      {
+        "month": 11,
+        "value": 2684451
+      },
+      {
+        "month": 12,
+        "value": 2779520
+      }
+    ],
+    "createdAt": "2026-01-19T12:31:22.200Z",
+    "status": "Closed"
+  },
+  {
+    "id": "deal-77",
+    "companyName": "Digit Insurance",
+    "industry": "Logistics",
+    "stage": "Series A",
+    "city": "Pune",
+    "riskLevel": "Low",
+    "roi": 10.8,
+    "investmentAsk": 47100000,
+    "raisedPct": 83,
+    "minTicket": 800000,
+    "employeeCount": 301,
+    "foundedYear": 2016,
+    "description": "Logistics company in Pune with proven product-market fit, scaling its go-to-market motion and expanding the team.",
+    "financials": {
+      "revenue": 27500000,
+      "ebitdaMargin": 7.4,
+      "burnRate": 2400000,
+      "valuation": 96200000
+    },
+    "riskFactors": [],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 16809990
+      },
+      {
+        "month": 2,
+        "value": 18551405
+      },
+      {
+        "month": 3,
+        "value": 20683751
+      },
+      {
+        "month": 4,
+        "value": 22034236
+      },
+      {
+        "month": 5,
+        "value": 23384722
+      },
+      {
+        "month": 6,
+        "value": 27471717
+      },
+      {
+        "month": 7,
+        "value": 29213133
+      },
+      {
+        "month": 8,
+        "value": 30563618
+      },
+      {
+        "month": 9,
+        "value": 33868754
+      },
+      {
+        "month": 10,
+        "value": 36001099
+      },
+      {
+        "month": 11,
+        "value": 37351585
+      },
+      {
+        "month": 12,
+        "value": 40265790
+      }
+    ],
+    "createdAt": "2025-01-19T12:31:22.200Z",
+    "status": "Closed"
+  },
+  {
+    "id": "deal-78",
+    "companyName": "Turtlemint",
+    "industry": "SaaS",
+    "stage": "Seed",
+    "city": "Pune",
+    "riskLevel": "Medium",
+    "roi": 22.4,
+    "investmentAsk": 1200000,
+    "raisedPct": 79,
+    "minTicket": 500000,
+    "employeeCount": 413,
+    "foundedYear": 2014,
+    "description": "Early-stage SaaS startup based in Pune, building core product with initial traction and a focused founding team.",
+    "financials": {
+      "revenue": 42200000,
+      "ebitdaMargin": 20.7,
+      "burnRate": 2900000,
+      "valuation": 456700000
+    },
+    "riskFactors": [
+      "Regulatory changes",
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 417120
+      },
+      {
+        "month": 2,
+        "value": 449869
+      },
+      {
+        "month": 3,
+        "value": 520538
+      },
+      {
+        "month": 4,
+        "value": 543807
+      },
+      {
+        "month": 5,
+        "value": 623956
+      },
+      {
+        "month": 6,
+        "value": 656705
+      },
+      {
+        "month": 7,
+        "value": 670495
+      },
+      {
+        "month": 8,
+        "value": 750644
+      },
+      {
+        "month": 9,
+        "value": 773913
+      },
+      {
+        "month": 10,
+        "value": 825622
+      },
+      {
+        "month": 11,
+        "value": 896291
+      },
+      {
+        "month": 12,
+        "value": 948000
+      }
+    ],
+    "createdAt": "2025-12-19T12:31:22.200Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-79",
+    "companyName": "Coverfox",
+    "industry": "E-Commerce",
+    "stage": "Seed",
+    "city": "Hyderabad",
+    "riskLevel": "Medium",
+    "roi": 19.9,
+    "investmentAsk": 16100000,
+    "raisedPct": 79,
+    "minTicket": 900000,
+    "employeeCount": 477,
+    "foundedYear": 2017,
+    "description": "Early-stage E-Commerce startup based in Hyderabad, building core product with initial traction and a focused founding team.",
+    "financials": {
+      "revenue": 66800000,
+      "ebitdaMargin": 11.5,
+      "burnRate": 5300000,
+      "valuation": 103600000
+    },
+    "riskFactors": [
+      "Market competition",
+      "Regulatory changes",
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 4833220
+      },
+      {
+        "month": 2,
+        "value": 6162934
+      },
+      {
+        "month": 3,
+        "value": 5839177
+      },
+      {
+        "month": 4,
+        "value": 6787321
+      },
+      {
+        "month": 5,
+        "value": 7989845
+      },
+      {
+        "month": 6,
+        "value": 8174848
+      },
+      {
+        "month": 7,
+        "value": 9250182
+      },
+      {
+        "month": 8,
+        "value": 9816755
+      },
+      {
+        "month": 9,
+        "value": 10256139
+      },
+      {
+        "month": 10,
+        "value": 10822713
+      },
+      {
+        "month": 11,
+        "value": 11389286
+      },
+      {
+        "month": 12,
+        "value": 12973380
+      }
+    ],
+    "createdAt": "2026-03-19T12:31:22.200Z",
+    "status": "Closing Soon"
+  },
+  {
+    "id": "deal-80",
+    "companyName": "PolicyBazaar SME",
+    "industry": "FinTech",
+    "stage": "Series A",
+    "city": "Mumbai",
+    "riskLevel": "Low",
+    "roi": 13,
+    "investmentAsk": 45700000,
+    "raisedPct": 87,
+    "minTicket": 700000,
+    "employeeCount": 296,
+    "foundedYear": 2017,
+    "description": "FinTech company in Mumbai with proven product-market fit, scaling its go-to-market motion and expanding the team.",
+    "financials": {
+      "revenue": 17700000,
+      "ebitdaMargin": 19,
+      "burnRate": 3300000,
+      "valuation": 469800000
+    },
+    "riskFactors": [
+      "Execution risk",
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 15903600
+      },
+      {
+        "month": 2,
+        "value": 19662633
+      },
+      {
+        "month": 3,
+        "value": 18650585
+      },
+      {
+        "month": 4,
+        "value": 23204798
+      },
+      {
+        "month": 5,
+        "value": 26566241
+      },
+      {
+        "month": 6,
+        "value": 26746964
+      },
+      {
+        "month": 7,
+        "value": 27325276
+      },
+      {
+        "month": 8,
+        "value": 32277079
+      },
+      {
+        "month": 9,
+        "value": 32457802
+      },
+      {
+        "month": 10,
+        "value": 36216835
+      },
+      {
+        "month": 11,
+        "value": 39578277
+      },
+      {
+        "month": 12,
+        "value": 40554180
+      }
+    ],
+    "createdAt": "2026-06-19T12:31:22.200Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-81",
+    "companyName": "Chargebee",
+    "industry": "AgriTech",
+    "stage": "Series B",
+    "city": "Jaipur",
+    "riskLevel": "Medium",
+    "roi": 23.4,
+    "investmentAsk": 24600000,
+    "raisedPct": 59,
+    "minTicket": 900000,
+    "employeeCount": 214,
+    "foundedYear": 2018,
+    "description": "Growth-stage AgriTech business headquartered in Jaipur, accelerating revenue expansion and entering new geographies.",
+    "financials": {
+      "revenue": 51500000,
+      "ebitdaMargin": 8.7,
+      "burnRate": 2200000,
+      "valuation": 204500000
+    },
+    "riskFactors": [
+      "Regulatory changes",
+      "Execution risk"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 5660460
+      },
+      {
+        "month": 2,
+        "value": 6452133
+      },
+      {
+        "month": 3,
+        "value": 7098665
+      },
+      {
+        "month": 4,
+        "value": 8616038
+      },
+      {
+        "month": 5,
+        "value": 9697991
+      },
+      {
+        "month": 6,
+        "value": 9183404
+      },
+      {
+        "month": 7,
+        "value": 10991056
+      },
+      {
+        "month": 8,
+        "value": 11347309
+      },
+      {
+        "month": 9,
+        "value": 12138982
+      },
+      {
+        "month": 10,
+        "value": 13075795
+      },
+      {
+        "month": 11,
+        "value": 13867467
+      },
+      {
+        "month": 12,
+        "value": 14078580
+      }
+    ],
+    "createdAt": "2025-12-19T12:31:22.200Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-82",
+    "companyName": "Freshworks SMB",
+    "industry": "EdTech",
+    "stage": "Seed",
+    "city": "Bengaluru",
+    "riskLevel": "High",
+    "roi": 22.8,
+    "investmentAsk": 15900000,
+    "raisedPct": 28,
+    "minTicket": 500000,
+    "employeeCount": 160,
+    "foundedYear": 2016,
+    "description": "Early-stage EdTech startup based in Bengaluru, building core product with initial traction and a focused founding team.",
+    "financials": {
+      "revenue": 40000000,
+      "ebitdaMargin": 18.5,
+      "burnRate": 2000000,
+      "valuation": 476200000
+    },
+    "riskFactors": [],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 1602720
+      },
+      {
+        "month": 2,
+        "value": 2201716
+      },
+      {
+        "month": 3,
+        "value": 2132913
+      },
+      {
+        "month": 4,
+        "value": 2731909
+      },
+      {
+        "month": 5,
+        "value": 2974745
+      },
+      {
+        "month": 6,
+        "value": 3084022
+      },
+      {
+        "month": 7,
+        "value": 3415898
+      },
+      {
+        "month": 8,
+        "value": 3391615
+      },
+      {
+        "month": 9,
+        "value": 3634451
+      },
+      {
+        "month": 10,
+        "value": 3921807
+      },
+      {
+        "month": 11,
+        "value": 4031084
+      },
+      {
+        "month": 12,
+        "value": 4585560
+      }
+    ],
+    "createdAt": "2026-03-19T12:31:22.200Z",
+    "status": "Closed"
+  },
+  {
+    "id": "deal-83",
+    "companyName": "Zoho Creator",
+    "industry": "Manufacturing",
+    "stage": "Seed",
+    "city": "Jaipur",
+    "riskLevel": "Medium",
+    "roi": 25.6,
+    "investmentAsk": 11300000,
+    "raisedPct": 83,
+    "minTicket": 400000,
+    "employeeCount": 194,
+    "foundedYear": 2019,
+    "description": "Early-stage Manufacturing startup based in Jaipur, building core product with initial traction and a focused founding team.",
+    "financials": {
+      "revenue": 61700000,
+      "ebitdaMargin": 1.2,
+      "burnRate": 2600000,
+      "valuation": 249500000
+    },
+    "riskFactors": [
+      "Market competition"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 3376440
+      },
+      {
+        "month": 2,
+        "value": 4450762
+      },
+      {
+        "month": 3,
+        "value": 5243714
+      },
+      {
+        "month": 4,
+        "value": 4911185
+      },
+      {
+        "month": 5,
+        "value": 5985507
+      },
+      {
+        "month": 6,
+        "value": 6590879
+      },
+      {
+        "month": 7,
+        "value": 6821091
+      },
+      {
+        "month": 8,
+        "value": 7707833
+      },
+      {
+        "month": 9,
+        "value": 7938045
+      },
+      {
+        "month": 10,
+        "value": 8262046
+      },
+      {
+        "month": 11,
+        "value": 8867418
+      },
+      {
+        "month": 12,
+        "value": 9472790
+      }
+    ],
+    "createdAt": "2024-11-19T12:31:22.200Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-84",
+    "companyName": "Leadsquared",
+    "industry": "HealthTech",
+    "stage": "Seed",
+    "city": "Jaipur",
+    "riskLevel": "Low",
+    "roi": 8.9,
+    "investmentAsk": 36800000,
+    "raisedPct": 83,
+    "minTicket": 900000,
+    "employeeCount": 122,
+    "foundedYear": 2014,
+    "description": "Early-stage HealthTech startup based in Jaipur, building core product with initial traction and a focused founding team.",
+    "financials": {
+      "revenue": 71000000,
+      "ebitdaMargin": 0.3,
+      "burnRate": 2600000,
+      "valuation": 341600000
+    },
+    "riskFactors": [
+      "Market competition",
+      "Execution risk",
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 11912160
+      },
+      {
+        "month": 2,
+        "value": 14799956
+      },
+      {
+        "month": 3,
+        "value": 16465993
+      },
+      {
+        "month": 4,
+        "value": 16299389
+      },
+      {
+        "month": 5,
+        "value": 18881745
+      },
+      {
+        "month": 6,
+        "value": 19936902
+      },
+      {
+        "month": 7,
+        "value": 20992058
+      },
+      {
+        "month": 8,
+        "value": 23574415
+      },
+      {
+        "month": 9,
+        "value": 25851331
+      },
+      {
+        "month": 10,
+        "value": 26906487
+      },
+      {
+        "month": 11,
+        "value": 29488844
+      },
+      {
+        "month": 12,
+        "value": 29322240
+      }
+    ],
+    "createdAt": "2025-05-19T12:31:22.200Z",
+    "status": "Open"
+  },
+  {
+    "id": "deal-85",
+    "companyName": "Capillary Tech",
+    "industry": "EdTech",
+    "stage": "Seed",
+    "city": "Chennai",
+    "riskLevel": "Medium",
+    "roi": 23.6,
+    "investmentAsk": 30800000,
+    "raisedPct": 44,
+    "minTicket": 200000,
+    "employeeCount": 44,
+    "foundedYear": 2013,
+    "description": "Early-stage EdTech startup based in Chennai, building core product with initial traction and a focused founding team.",
+    "financials": {
+      "revenue": 73100000,
+      "ebitdaMargin": 2.7,
+      "burnRate": 600000,
+      "valuation": 89900000
+    },
+    "riskFactors": [
+      "Execution risk",
+      "Customer concentration"
+    ],
+    "growthHistory": [
+      {
+        "month": 1,
+        "value": 5556320
+      },
+      {
+        "month": 2,
+        "value": 5888960
+      },
+      {
+        "month": 3,
+        "value": 6763680
+      },
+      {
+        "month": 4,
+        "value": 7502880
+      },
+      {
+        "month": 5,
+        "value": 8919680
+      },
+      {
+        "month": 6,
+        "value": 9116800
+      },
+      {
+        "month": 7,
+        "value": 9856000
+      },
+      {
+        "month": 8,
+        "value": 10053120
+      },
+      {
+        "month": 9,
+        "value": 11605440
+      },
+      {
+        "month": 10,
+        "value": 11802560
+      },
+      {
+        "month": 11,
+        "value": 12135200
+      },
+      {
+        "month": 12,
+        "value": 13823040
+      }
+    ],
+    "createdAt": "2025-05-19T12:31:22.202Z",
+    "status": "Closing Soon"
+  }
+]
